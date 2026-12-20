@@ -1,0 +1,1 @@
+﻿shipment_id,purchase_order_id,batch_id,material_id,upstream_supplier_id,downstream_supplier_id,dispatch_date,receipt_date,quantity,unit,origin_country,destination_country,plant_id,port_id,transport_reference,source_document_id,source_url,verification_status

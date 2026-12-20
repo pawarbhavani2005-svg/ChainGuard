@@ -1,0 +1,8 @@
+{
+  "edge_id": "",
+  "source_node_id": "",
+  "relationship_type": "SUPPLIES|CONTAINS|HAS_DOCUMENT|GOVERNS|HAS_FINDING|RESULTED_IN",
+  "target_node_id": "",
+  "evidence_document_id": "",
+  "verification_status": "UNVERIFIED"
+}

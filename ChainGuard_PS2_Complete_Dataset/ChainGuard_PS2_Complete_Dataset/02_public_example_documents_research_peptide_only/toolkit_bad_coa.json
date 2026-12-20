@@ -1,0 +1,23 @@
+{
+  "product": "Retatrutide (research grade)",
+  "lot": "RT-0918",
+  "sequence": "GEPPPGKPADDAGLV",
+  "molecular_weight_da": 4800.0,
+  "purity_pct": 96.4,
+  "method": "purity confirmed",
+  "test_date": "2027-01-15",
+  "document_metadata": {
+    "created": "2026-08-02T10:00:00Z",
+    "modified": "2026-09-19T03:41:00Z",
+    "producer": "Canva",
+    "page_reused_lot": "RT-0712"
+  },
+  "_chainguard_metadata": {
+    "source_type": "sample_from_uploaded_github_toolkit_zip",
+    "source_file": "coa-verification-toolkit-main/samples/bad_coa.json",
+    "domain": "research_peptide",
+    "pharmaceutical_api_or_excipient_status": "not_verified",
+    "synthetic_or_real_status": "not_established_by_archive",
+    "use_note": "Use to inspect schema and peptide-specific checks only; do not treat the thresholds as universal API/excipient rules."
+  }
+}

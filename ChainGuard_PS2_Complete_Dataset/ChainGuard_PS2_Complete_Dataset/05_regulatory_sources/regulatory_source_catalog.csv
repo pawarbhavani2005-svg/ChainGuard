@@ -1,0 +1,5 @@
+﻿source_id,authority,title,official_url,scope_and_caution
+FDA Q7,FDA,Q7 Good Manufacturing Practice Guidance for Active Pharmaceutical Ingredients,https://www.fda.gov/regulatory-information/search-fda-guidance-documents/q7-good-manufacturing-practice-guidance-active-pharmaceutical-ingredients,GMP/API guidance; verify current version and applicability
+ICH Quality Guidelines,ICH,"ICH Quality Guidelines (includes Q7, Q9 and Q10)",https://www.ich.org/page/quality-guidelines,Download official documents and record version/page/section
+FDA NDC,FDA/openFDA,National Drug Code Directory,https://open.fda.gov/apis/drug/ndc/,Final marketed drug listings; not an API supplier qualification or FDA approval list
+FDA NDC downloads,FDA/openFDA,Downloadable NDC JSON dataset,https://open.fda.gov/apis/drug/ndc/download/,Dataset updates; record retrieval date and version

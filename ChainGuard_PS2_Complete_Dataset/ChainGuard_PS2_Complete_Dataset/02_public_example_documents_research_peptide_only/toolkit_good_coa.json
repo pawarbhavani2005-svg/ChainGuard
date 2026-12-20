@@ -1,0 +1,26 @@
+{
+  "product": "BPC-157 (research grade)",
+  "lot": "HP-BPC-2409-A",
+  "sequence": "GEPPPGKPADDAGLV",
+  "modifications": [],
+  "molecular_weight_da": 1419.55,
+  "purity_pct": 99.2,
+  "method": "RP-HPLC (C18, 214 nm) + ESI-MS identity",
+  "instrument": "Agilent 1260 / 6120",
+  "analyst": "QC-07",
+  "test_date": "2026-09-01",
+  "retest_date": "2028-09-01",
+  "document_metadata": {
+    "created": "2026-09-01T09:12:00Z",
+    "modified": "2026-09-01T09:12:00Z",
+    "producer": "LabLIMS Report Generator 4.2"
+  },
+  "_chainguard_metadata": {
+    "source_type": "sample_from_uploaded_github_toolkit_zip",
+    "source_file": "coa-verification-toolkit-main/samples/good_coa.json",
+    "domain": "research_peptide",
+    "pharmaceutical_api_or_excipient_status": "not_verified",
+    "synthetic_or_real_status": "not_established_by_archive",
+    "use_note": "Use to inspect schema and peptide-specific checks only; do not treat the thresholds as universal API/excipient rules."
+  }
+}
