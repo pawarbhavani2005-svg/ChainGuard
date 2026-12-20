@@ -1,0 +1,26 @@
+{
+  "document_type": "CoO",
+  "document_id": "DOC-C14-COO",
+  "supplier_id": "SUP-T1-105",
+  "material_id": "MAT-008",
+  "batch_id": "BATCH-701",
+  "certificate_number": "COO/-T1-105/2026/0009",
+  "country_of_origin": "India",
+  "exporter_name": "Cellulose Craft Pharma Pvt Ltd",
+  "producer_name": "Cellulose Craft Pharma Pvt Ltd",
+  "issue_date": "2026-09-22",
+  "origin_evidence": [
+    {
+      "evidence_type": "PRODUCER_DECLARATION",
+      "reference": "PD-DOC-C14-COO"
+    },
+    {
+      "evidence_type": "MANUFACTURING_RECORD_REFERENCE",
+      "reference": "MR-BATCH-701"
+    }
+  ],
+  "origin_explanation": "",
+  "remarks": "Hypromellose produced by Cellulose Craft Pharma Pvt Ltd in India; exported by Cellulose Craft Pharma Pvt Ltd on 22 September 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C14-COO",
+  "verification_status": "VERIFIED"
+}

@@ -1,0 +1,35 @@
+﻿node_id,country,gmp_status,qualification_status,supplier_name,supplier_tier
+SUP-MFG-001,India,GMP_COMPLIANT,QUALIFIED,Vantora Pharma Formulations Pvt Ltd,MANUFACTURER
+SUP-T3-001,China,GMP_COMPLIANT,QUALIFIED,Qingshan Aniline Intermediates Co Ltd,TIER_3
+SUP-T2-001,India,GMP_COMPLIANT,QUALIFIED,Sahyadri Fine Chem Pvt Ltd,TIER_2
+SUP-T1-001,India,GMP_COMPLIANT,QUALIFIED,Corvane Lifesciences Pvt Ltd,TIER_1
+SUP-T3-002,Switzerland,GMP_COMPLIANT,QUALIFIED,Alpenrose Milk Solids AG,TIER_3
+SUP-T2-002,Ireland,GMP_COMPLIANT,QUALIFIED,Lakeshore Dairy Ingredients Ltd,TIER_2
+SUP-T1-002,Ireland,GMP_COMPLIANT,QUALIFIED,Emerald Isle Excipients Ltd,TIER_1
+SUP-T3-003,Estonia,GMP_COMPLIANT,QUALIFIED,Baltic Cellulose Pulp OU,TIER_3
+SUP-T2-003,Denmark,GMP_COMPLIANT,QUALIFIED,Nordhavn Excipient Trading ApS,TIER_2
+SUP-T1-003,Switzerland,GMP_COMPLIANT,QUALIFIED,Helvetia Pharma Ingredients AG,TIER_1
+SUP-T3-004,Germany,GMP_COMPLIANT,QUALIFIED,Rheinwald Stearates GmbH,TIER_3
+SUP-T2-004,Germany,GMP_COMPLIANT,QUALIFIED,Bavaria Oleochemical Processing GmbH,TIER_2
+SUP-T1-004,Germany,GMP_COMPLIANT,QUALIFIED,Rhine Pharma Excipients GmbH,TIER_1
+SUP-T3-005,India,GMP_COMPLIANT,QUALIFIED,Kalinga Vinyl Polymers Pvt Ltd,TIER_3
+SUP-T2-005,India,GMP_COMPLIANT,QUALIFIED,Godavari Specialty Polymers Pvt Ltd,TIER_2
+SUP-T1-005,India,GMP_COMPLIANT,QUALIFIED,Zenith Excipients India Pvt Ltd,TIER_1
+SUP-T3-006,USA,GMP_COMPLIANT,QUALIFIED,Prairie Grain Milling Inc,TIER_3
+SUP-T2-006,USA,GMP_COMPLIANT,QUALIFIED,Midwest Starch Refiners LLC,TIER_2
+SUP-T1-006,USA,GMP_COMPLIANT,QUALIFIED,Atlantic Starch and Derivatives Inc,TIER_1
+SUP-T3-101,China,GMP_COMPLIANT,QUALIFIED,Anhui Vinylpyrrolidone Works Co Ltd,TIER_3
+SUP-T2-101,India,GMP_COMPLIANT,QUALIFIED,Deccan Polymer Intermediates Pvt Ltd,TIER_2
+SUP-T1-101,India,GMP_COMPLIANT,QUALIFIED,Konkan Excipients Pvt Ltd,TIER_1
+SUP-T3-102,China,GMP_COMPLIANT,QUALIFIED,Jiangsu Phenol Chemicals Co Ltd,TIER_3
+SUP-T2-102,India,GMP_COMPLIANT,QUALIFIED,Vizag Chem Intermediates Pvt Ltd,TIER_2
+SUP-T1-102,India,GMP_COMPLIANT,QUALIFIED,Pinnacle API Partners India Pvt Ltd,TIER_1
+SUP-T3-103,Sweden,GMP_COMPLIANT,QUALIFIED,Oleo Nordic AB,TIER_3
+SUP-T2-103,Germany,GMP_COMPLIANT,QUALIFIED,Hanseatic Fatty Acids GmbH,TIER_2
+SUP-T1-103,Italy,GMP_COMPLIANT,QUALIFIED,Tiber Pharma Stearates SRL,TIER_1
+SUP-T3-104,United Kingdom,GMP_COMPLIANT,QUALIFIED,Cambrian Dairy Solids Ltd,TIER_3
+SUP-T2-104,Ireland,GMP_COMPLIANT,QUALIFIED,Shannon Lactose Processing Ltd,TIER_2
+SUP-T1-104,Ireland,GMP_COMPLIANT,QUALIFIED,Liffey Excipients Ltd,TIER_1
+SUP-T3-105,India,GMP_COMPLIANT,QUALIFIED,Narmada Pulp Chemicals Pvt Ltd,TIER_3
+SUP-T2-105,India,GMP_COMPLIANT,QUALIFIED,Sabarmati Cellulose Ethers Pvt Ltd,TIER_2
+SUP-T1-105,India,GMP_COMPLIANT,QUALIFIED,Cellulose Craft Pharma Pvt Ltd,TIER_1

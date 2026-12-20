@@ -1,0 +1,77 @@
+{
+  "document_type": "CoA",
+  "document_id": "DOC-C02-COA",
+  "supplier_id": "SUP-T1-002",
+  "material_id": "MAT-002",
+  "batch_id": "BATCH-302",
+  "certificate_number": "COA/-T1-002/2024/0002",
+  "issue_date": "2024-10-08",
+  "manufacturing_date": "2024-10-01",
+  "expiry_date": "2026-09-30",
+  "tests": [
+    {
+      "test_name": "Water content",
+      "method": "Karl Fischer",
+      "specification": "4.5 - 5.5 %",
+      "acceptance_min": 4.5,
+      "acceptance_max": 5.5,
+      "unit": "%",
+      "result_value": 5.15,
+      "result_text": "5.15 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Sulfated ash",
+      "method": "Gravimetric",
+      "specification": "NMT 0.1 %",
+      "acceptance_min": null,
+      "acceptance_max": 0.1,
+      "unit": "%",
+      "result_value": 0.04,
+      "result_text": "0.04 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Heavy metals",
+      "method": "Colorimetric",
+      "specification": "NMT 5 ppm",
+      "acceptance_min": null,
+      "acceptance_max": 5,
+      "unit": "ppm",
+      "result_value": 2.24,
+      "result_text": "2.24 ppm",
+      "conforms": true
+    },
+    {
+      "test_name": "Total aerobic microbial count",
+      "method": "Plate count",
+      "specification": "NMT 100 cfu/g",
+      "acceptance_min": null,
+      "acceptance_max": 100,
+      "unit": "cfu/g",
+      "result_value": 18.73,
+      "result_text": "18.73 cfu/g",
+      "conforms": true
+    },
+    {
+      "test_name": "Identification",
+      "method": "IR spectroscopy",
+      "specification": "Conforms to reference spectrum",
+      "acceptance_min": null,
+      "acceptance_max": null,
+      "unit": "qualitative",
+      "result_value": null,
+      "result_text": "Conforms",
+      "conforms": true
+    }
+  ],
+  "reported_conclusion": "Complies",
+  "manufacturing_site": {
+    "name": "Emerald Isle Excipients Ltd",
+    "country": "Ireland"
+  },
+  "released_by": "Sofia Marini",
+  "remarks": "Batch BATCH-302 of Lactose Monohydrate was manufactured at Emerald Isle Excipients Ltd (Ireland) on 01 October 2024 and released by QA on 08 October 2024.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C02-COA",
+  "verification_status": "VERIFIED"
+}

@@ -1,0 +1,3326 @@
+[
+  {
+    "node_id": "SUP-MFG-001",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Vantora Pharma Formulations Pvt Ltd",
+      "country": "India",
+      "supplier_tier": "MANUFACTURER",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T3-001",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Qingshan Aniline Intermediates Co Ltd",
+      "country": "China",
+      "supplier_tier": "TIER_3",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T2-001",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Sahyadri Fine Chem Pvt Ltd",
+      "country": "India",
+      "supplier_tier": "TIER_2",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T1-001",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Corvane Lifesciences Pvt Ltd",
+      "country": "India",
+      "supplier_tier": "TIER_1",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T3-002",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Alpenrose Milk Solids AG",
+      "country": "Switzerland",
+      "supplier_tier": "TIER_3",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T2-002",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Lakeshore Dairy Ingredients Ltd",
+      "country": "Ireland",
+      "supplier_tier": "TIER_2",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T1-002",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Emerald Isle Excipients Ltd",
+      "country": "Ireland",
+      "supplier_tier": "TIER_1",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T3-003",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Baltic Cellulose Pulp OU",
+      "country": "Estonia",
+      "supplier_tier": "TIER_3",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T2-003",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Nordhavn Excipient Trading ApS",
+      "country": "Denmark",
+      "supplier_tier": "TIER_2",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T1-003",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Helvetia Pharma Ingredients AG",
+      "country": "Switzerland",
+      "supplier_tier": "TIER_1",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T3-004",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Rheinwald Stearates GmbH",
+      "country": "Germany",
+      "supplier_tier": "TIER_3",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T2-004",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Bavaria Oleochemical Processing GmbH",
+      "country": "Germany",
+      "supplier_tier": "TIER_2",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T1-004",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Rhine Pharma Excipients GmbH",
+      "country": "Germany",
+      "supplier_tier": "TIER_1",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T3-005",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Kalinga Vinyl Polymers Pvt Ltd",
+      "country": "India",
+      "supplier_tier": "TIER_3",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T2-005",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Godavari Specialty Polymers Pvt Ltd",
+      "country": "India",
+      "supplier_tier": "TIER_2",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T1-005",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Zenith Excipients India Pvt Ltd",
+      "country": "India",
+      "supplier_tier": "TIER_1",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T3-006",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Prairie Grain Milling Inc",
+      "country": "USA",
+      "supplier_tier": "TIER_3",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T2-006",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Midwest Starch Refiners LLC",
+      "country": "USA",
+      "supplier_tier": "TIER_2",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T1-006",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Atlantic Starch and Derivatives Inc",
+      "country": "USA",
+      "supplier_tier": "TIER_1",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T3-101",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Anhui Vinylpyrrolidone Works Co Ltd",
+      "country": "China",
+      "supplier_tier": "TIER_3",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T2-101",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Deccan Polymer Intermediates Pvt Ltd",
+      "country": "India",
+      "supplier_tier": "TIER_2",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T1-101",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Konkan Excipients Pvt Ltd",
+      "country": "India",
+      "supplier_tier": "TIER_1",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T3-102",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Jiangsu Phenol Chemicals Co Ltd",
+      "country": "China",
+      "supplier_tier": "TIER_3",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T2-102",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Vizag Chem Intermediates Pvt Ltd",
+      "country": "India",
+      "supplier_tier": "TIER_2",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T1-102",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Pinnacle API Partners India Pvt Ltd",
+      "country": "India",
+      "supplier_tier": "TIER_1",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T3-103",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Oleo Nordic AB",
+      "country": "Sweden",
+      "supplier_tier": "TIER_3",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T2-103",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Hanseatic Fatty Acids GmbH",
+      "country": "Germany",
+      "supplier_tier": "TIER_2",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T1-103",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Tiber Pharma Stearates SRL",
+      "country": "Italy",
+      "supplier_tier": "TIER_1",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T3-104",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Cambrian Dairy Solids Ltd",
+      "country": "United Kingdom",
+      "supplier_tier": "TIER_3",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T2-104",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Shannon Lactose Processing Ltd",
+      "country": "Ireland",
+      "supplier_tier": "TIER_2",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T1-104",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Liffey Excipients Ltd",
+      "country": "Ireland",
+      "supplier_tier": "TIER_1",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T3-105",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Narmada Pulp Chemicals Pvt Ltd",
+      "country": "India",
+      "supplier_tier": "TIER_3",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T2-105",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Sabarmati Cellulose Ethers Pvt Ltd",
+      "country": "India",
+      "supplier_tier": "TIER_2",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SUP-T1-105",
+    "node_type": "Supplier",
+    "properties": {
+      "supplier_name": "Cellulose Craft Pharma Pvt Ltd",
+      "country": "India",
+      "supplier_tier": "TIER_1",
+      "gmp_status": "GMP_COMPLIANT",
+      "qualification_status": "QUALIFIED"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "MAT-001",
+    "node_type": "Material",
+    "properties": {
+      "material_name": "Paracetamol",
+      "material_type": "API",
+      "cas_number": "103-90-2"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "MAT-002",
+    "node_type": "Material",
+    "properties": {
+      "material_name": "Lactose Monohydrate",
+      "material_type": "EXCIPIENT",
+      "cas_number": "64044-51-5"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "MAT-003",
+    "node_type": "Material",
+    "properties": {
+      "material_name": "Microcrystalline Cellulose",
+      "material_type": "EXCIPIENT",
+      "cas_number": "9004-34-6"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "MAT-004",
+    "node_type": "Material",
+    "properties": {
+      "material_name": "Magnesium Stearate",
+      "material_type": "EXCIPIENT",
+      "cas_number": "557-04-0"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "MAT-005",
+    "node_type": "Material",
+    "properties": {
+      "material_name": "Povidone K30",
+      "material_type": "EXCIPIENT",
+      "cas_number": "9003-39-8"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "MAT-006",
+    "node_type": "Material",
+    "properties": {
+      "material_name": "Maize Starch",
+      "material_type": "EXCIPIENT",
+      "cas_number": "9005-25-8"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "MAT-007",
+    "node_type": "Material",
+    "properties": {
+      "material_name": "Lactose Anhydrous",
+      "material_type": "EXCIPIENT",
+      "cas_number": "63-42-3"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "MAT-008",
+    "node_type": "Material",
+    "properties": {
+      "material_name": "Hypromellose",
+      "material_type": "EXCIPIENT",
+      "cas_number": "9004-65-3"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "BATCH-301",
+    "node_type": "Batch",
+    "properties": {
+      "material_id": "MAT-001",
+      "manufacturer_supplier_id": "SUP-T1-001",
+      "manufacturing_date": "2026-09-02",
+      "expiry_date": "2028-09-01",
+      "quantity": 500,
+      "unit": "kg",
+      "country_of_origin": "India"
+    },
+    "source_document_id": "DOC-C01-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "BATCH-302",
+    "node_type": "Batch",
+    "properties": {
+      "material_id": "MAT-002",
+      "manufacturer_supplier_id": "SUP-T1-002",
+      "manufacturing_date": "2024-10-01",
+      "expiry_date": "2026-09-30",
+      "quantity": 500,
+      "unit": "kg",
+      "country_of_origin": "Ireland"
+    },
+    "source_document_id": "DOC-C02-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "BATCH-303",
+    "node_type": "Batch",
+    "properties": {
+      "material_id": "MAT-003",
+      "manufacturer_supplier_id": "SUP-T1-003",
+      "manufacturing_date": "2026-09-04",
+      "expiry_date": "2028-09-03",
+      "quantity": 500,
+      "unit": "kg",
+      "country_of_origin": "Switzerland"
+    },
+    "source_document_id": "DOC-C03-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "BATCH-304",
+    "node_type": "Batch",
+    "properties": {
+      "material_id": "MAT-004",
+      "manufacturer_supplier_id": "SUP-T1-004",
+      "manufacturing_date": "2026-09-05",
+      "expiry_date": "2028-09-04",
+      "quantity": 500,
+      "unit": "kg",
+      "country_of_origin": "Germany"
+    },
+    "source_document_id": "DOC-C04-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "BATCH-305",
+    "node_type": "Batch",
+    "properties": {
+      "material_id": "MAT-005",
+      "manufacturer_supplier_id": "SUP-T1-005",
+      "manufacturing_date": "2026-09-06",
+      "expiry_date": "2028-09-05",
+      "quantity": 500,
+      "unit": "kg",
+      "country_of_origin": "India"
+    },
+    "source_document_id": "DOC-C05-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "BATCH-306",
+    "node_type": "Batch",
+    "properties": {
+      "material_id": "MAT-006",
+      "manufacturer_supplier_id": "SUP-T1-006",
+      "manufacturing_date": "2026-09-07",
+      "expiry_date": "2028-09-06",
+      "quantity": 500,
+      "unit": "kg",
+      "country_of_origin": "USA"
+    },
+    "source_document_id": "DOC-C06-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "BATCH-307",
+    "node_type": "Batch",
+    "properties": {
+      "material_id": "MAT-001",
+      "manufacturer_supplier_id": "SUP-T1-001",
+      "manufacturing_date": "2026-09-08",
+      "expiry_date": "2028-09-07",
+      "quantity": 500,
+      "unit": "kg",
+      "country_of_origin": "India"
+    },
+    "source_document_id": "DOC-C07-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "BATCH-308",
+    "node_type": "Batch",
+    "properties": {
+      "material_id": "MAT-002",
+      "manufacturer_supplier_id": "SUP-T1-002",
+      "manufacturing_date": "2026-09-09",
+      "expiry_date": "2028-09-08",
+      "quantity": 500,
+      "unit": "kg",
+      "country_of_origin": "Ireland"
+    },
+    "source_document_id": "DOC-C08-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "BATCH-701",
+    "node_type": "Batch",
+    "properties": {
+      "material_id": "MAT-008",
+      "manufacturer_supplier_id": "SUP-T1-105",
+      "manufacturing_date": "2026-09-15",
+      "expiry_date": "2028-09-14",
+      "quantity": 500,
+      "unit": "kg",
+      "country_of_origin": "India"
+    },
+    "source_document_id": "DOC-C14-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "BATCH-401",
+    "node_type": "Batch",
+    "properties": {
+      "material_id": "MAT-005",
+      "manufacturer_supplier_id": "SUP-T3-101",
+      "manufacturing_date": "2026-07-28",
+      "expiry_date": "2028-07-27",
+      "quantity": 1000,
+      "unit": "kg",
+      "country_of_origin": "China"
+    },
+    "source_document_id": "DOC-C09-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "BATCH-101",
+    "node_type": "Batch",
+    "properties": {
+      "material_id": "MAT-001",
+      "manufacturer_supplier_id": "SUP-T3-102",
+      "manufacturing_date": "2026-07-31",
+      "expiry_date": "2028-07-27",
+      "quantity": 1000,
+      "unit": "kg",
+      "country_of_origin": "China"
+    },
+    "source_document_id": "DOC-C10-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "BATCH-205",
+    "node_type": "Batch",
+    "properties": {
+      "material_id": "MAT-001",
+      "manufacturer_supplier_id": "SUP-T1-102",
+      "manufacturing_date": "2026-09-04",
+      "expiry_date": "2028-09-03",
+      "quantity": 1000,
+      "unit": "kg",
+      "country_of_origin": "India"
+    },
+    "source_document_id": "DOC-C10-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "BATCH-501",
+    "node_type": "Batch",
+    "properties": {
+      "material_id": "MAT-004",
+      "manufacturer_supplier_id": "SUP-T3-103",
+      "manufacturing_date": "2026-08-03",
+      "expiry_date": "2028-08-02",
+      "quantity": 1000,
+      "unit": "kg",
+      "country_of_origin": "Sweden"
+    },
+    "source_document_id": "DOC-C11-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "BATCH-601",
+    "node_type": "Batch",
+    "properties": {
+      "material_id": "MAT-002",
+      "manufacturer_supplier_id": "SUP-T3-104",
+      "manufacturing_date": "2026-08-06",
+      "expiry_date": "2028-08-05",
+      "quantity": 1000,
+      "unit": "kg",
+      "country_of_origin": "United Kingdom"
+    },
+    "source_document_id": "DOC-C12-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C01",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0101",
+      "batch_id": "BATCH-301",
+      "material_id": "MAT-001",
+      "upstream_supplier_id": "SUP-T1-001",
+      "downstream_supplier_id": "SUP-MFG-001",
+      "dispatch_date": "2026-11-11",
+      "receipt_date": "2026-11-17",
+      "quantity": 500,
+      "origin_country": "India",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C01",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C02",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0102",
+      "batch_id": "BATCH-302",
+      "material_id": "MAT-002",
+      "upstream_supplier_id": "SUP-T1-002",
+      "downstream_supplier_id": "SUP-MFG-001",
+      "dispatch_date": "2026-12-02",
+      "receipt_date": "2026-12-08",
+      "quantity": 500,
+      "origin_country": "Ireland",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C02",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C03",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0103",
+      "batch_id": "BATCH-303",
+      "material_id": "MAT-003",
+      "upstream_supplier_id": "SUP-T1-003",
+      "downstream_supplier_id": "SUP-MFG-001",
+      "dispatch_date": "2026-11-13",
+      "receipt_date": "2026-11-19",
+      "quantity": 500,
+      "origin_country": "Switzerland",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C03",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C04",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0104",
+      "batch_id": "BATCH-304",
+      "material_id": "MAT-004",
+      "upstream_supplier_id": "SUP-T1-004",
+      "downstream_supplier_id": "SUP-MFG-001",
+      "dispatch_date": "2026-11-14",
+      "receipt_date": "2026-11-20",
+      "quantity": 500,
+      "origin_country": "Germany",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C04",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C05",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0105",
+      "batch_id": "BATCH-305",
+      "material_id": "MAT-005",
+      "upstream_supplier_id": "SUP-T1-005",
+      "downstream_supplier_id": "SUP-MFG-001",
+      "dispatch_date": "2026-11-15",
+      "receipt_date": "2026-11-21",
+      "quantity": 500,
+      "origin_country": "India",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C05",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C06",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0106",
+      "batch_id": "BATCH-306",
+      "material_id": "MAT-006",
+      "upstream_supplier_id": "SUP-T1-006",
+      "downstream_supplier_id": "SUP-MFG-001",
+      "dispatch_date": "2026-11-16",
+      "receipt_date": "2026-11-22",
+      "quantity": 500,
+      "origin_country": "USA",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C06",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C07",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0107",
+      "batch_id": "BATCH-307",
+      "material_id": "MAT-001",
+      "upstream_supplier_id": "SUP-T1-001",
+      "downstream_supplier_id": "SUP-MFG-001",
+      "dispatch_date": "2026-11-17",
+      "receipt_date": "2026-11-23",
+      "quantity": 500,
+      "origin_country": "India",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C07",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C08",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0108",
+      "batch_id": "BATCH-308",
+      "material_id": "MAT-002",
+      "upstream_supplier_id": "SUP-T1-002",
+      "downstream_supplier_id": "SUP-MFG-001",
+      "dispatch_date": "2026-11-18",
+      "receipt_date": "2026-11-24",
+      "quantity": 500,
+      "origin_country": "Ireland",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C08",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C14",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0114",
+      "batch_id": "BATCH-701",
+      "material_id": "MAT-008",
+      "upstream_supplier_id": "SUP-T1-105",
+      "downstream_supplier_id": "SUP-MFG-001",
+      "dispatch_date": "2026-11-24",
+      "receipt_date": "2026-11-30",
+      "quantity": 500,
+      "origin_country": "India",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C14",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C09-H1",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0290",
+      "batch_id": "BATCH-401",
+      "material_id": "MAT-005",
+      "upstream_supplier_id": "SUP-T3-101",
+      "downstream_supplier_id": "SUP-T2-101",
+      "dispatch_date": "2026-08-11",
+      "receipt_date": "2026-08-17",
+      "quantity": 1000,
+      "origin_country": "China",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C09-H1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C09-H2",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0291",
+      "batch_id": "BATCH-401",
+      "material_id": "MAT-005",
+      "upstream_supplier_id": "SUP-T2-101",
+      "downstream_supplier_id": "SUP-T1-101",
+      "dispatch_date": "2026-08-22",
+      "receipt_date": "2026-08-28",
+      "quantity": 1000,
+      "origin_country": "India",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C09-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C09-H3",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0292",
+      "batch_id": "BATCH-401",
+      "material_id": "MAT-005",
+      "upstream_supplier_id": "SUP-T1-101",
+      "downstream_supplier_id": "SUP-MFG-001",
+      "dispatch_date": "2026-09-06",
+      "receipt_date": "2026-09-12",
+      "quantity": 1000,
+      "origin_country": "India",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C09-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C10-H1",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0300",
+      "batch_id": "BATCH-101",
+      "material_id": "MAT-001",
+      "upstream_supplier_id": "SUP-T3-102",
+      "downstream_supplier_id": "SUP-T2-102",
+      "dispatch_date": "2026-08-14",
+      "receipt_date": "2026-08-20",
+      "quantity": 1000,
+      "origin_country": "China",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C10-H1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C10-H2",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0301",
+      "batch_id": "BATCH-101",
+      "material_id": "MAT-001",
+      "upstream_supplier_id": "SUP-T2-102",
+      "downstream_supplier_id": "SUP-T1-102",
+      "dispatch_date": "2026-08-25",
+      "receipt_date": "2026-08-31",
+      "quantity": 1000,
+      "origin_country": "India",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C10-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C10-H3",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0302",
+      "batch_id": "BATCH-205",
+      "material_id": "MAT-001",
+      "upstream_supplier_id": "SUP-T1-102",
+      "downstream_supplier_id": "SUP-MFG-001",
+      "dispatch_date": "2026-09-09",
+      "receipt_date": "2026-09-15",
+      "quantity": 1000,
+      "origin_country": "India",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C10-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C11-H2",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0311",
+      "batch_id": "BATCH-501",
+      "material_id": "MAT-004",
+      "upstream_supplier_id": "SUP-T2-103",
+      "downstream_supplier_id": "SUP-T1-103",
+      "dispatch_date": "2026-08-28",
+      "receipt_date": "2026-09-03",
+      "quantity": 1000,
+      "origin_country": "Germany",
+      "destination_country": "Italy"
+    },
+    "source_document_id": "DOC-DN-SHP-C11-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C11-H3",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0312",
+      "batch_id": "BATCH-501",
+      "material_id": "MAT-004",
+      "upstream_supplier_id": "SUP-T1-103",
+      "downstream_supplier_id": "SUP-MFG-001",
+      "dispatch_date": "2026-09-12",
+      "receipt_date": "2026-09-18",
+      "quantity": 1000,
+      "origin_country": "Italy",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C11-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C12-H1",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0320",
+      "batch_id": "BATCH-601",
+      "material_id": "MAT-002",
+      "upstream_supplier_id": "SUP-T3-104",
+      "downstream_supplier_id": "SUP-T2-104",
+      "dispatch_date": "2026-08-20",
+      "receipt_date": "2026-08-26",
+      "quantity": 1000,
+      "origin_country": "United Kingdom",
+      "destination_country": "Ireland"
+    },
+    "source_document_id": "DOC-DN-SHP-C12-H1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C12-H2",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0321",
+      "batch_id": "BATCH-601",
+      "material_id": "MAT-002",
+      "upstream_supplier_id": "SUP-T2-104",
+      "downstream_supplier_id": "SUP-T1-104",
+      "dispatch_date": "2026-08-31",
+      "receipt_date": "2026-09-06",
+      "quantity": 1000,
+      "origin_country": "Ireland",
+      "destination_country": "Ireland"
+    },
+    "source_document_id": "DOC-DN-SHP-C12-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "SHP-C12-H3",
+    "node_type": "Shipment",
+    "properties": {
+      "purchase_order_id": "PO-2026-0322",
+      "batch_id": "BATCH-601",
+      "material_id": "MAT-007",
+      "upstream_supplier_id": "SUP-T1-104",
+      "downstream_supplier_id": "SUP-MFG-001",
+      "dispatch_date": "2026-09-15",
+      "receipt_date": "2026-09-21",
+      "quantity": 1000,
+      "origin_country": "Ireland",
+      "destination_country": "India"
+    },
+    "source_document_id": "DOC-DN-SHP-C12-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-001-T3T2",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-001-T3T2",
+      "supplier_id": "SUP-T3-001",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-001-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-001-T2T1",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-001-T2T1",
+      "supplier_id": "SUP-T2-001",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-001-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-001-T1MFG",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-001-T1MFG",
+      "supplier_id": "SUP-T1-001",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-001-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-002-T3T2",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-002-T3T2",
+      "supplier_id": "SUP-T3-002",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-002-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-002-T2T1",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-002-T2T1",
+      "supplier_id": "SUP-T2-002",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-002-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-002-T1MFG",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-002-T1MFG",
+      "supplier_id": "SUP-T1-002",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-002-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-003-T3T2",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-003-T3T2",
+      "supplier_id": "SUP-T3-003",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-003-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-003-T2T1",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-003-T2T1",
+      "supplier_id": "SUP-T2-003",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-003-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-003-T1MFG",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-003-T1MFG",
+      "supplier_id": "SUP-T1-003",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-003-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-004-T3T2",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-004-T3T2",
+      "supplier_id": "SUP-T3-004",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-004-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-004-T2T1",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-004-T2T1",
+      "supplier_id": "SUP-T2-004",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-004-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-004-T1MFG",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-004-T1MFG",
+      "supplier_id": "SUP-T1-004",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-004-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-005-T3T2",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-005-T3T2",
+      "supplier_id": "SUP-T3-005",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-005-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-005-T2T1",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-005-T2T1",
+      "supplier_id": "SUP-T2-005",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-005-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-005-T1MFG",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-005-T1MFG",
+      "supplier_id": "SUP-T1-005",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-005-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-006-T3T2",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-006-T3T2",
+      "supplier_id": "SUP-T3-006",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-006-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-006-T2T1",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-006-T2T1",
+      "supplier_id": "SUP-T2-006",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-006-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-006-T1MFG",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-006-T1MFG",
+      "supplier_id": "SUP-T1-006",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-006-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-105-T3T2",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-105-T3T2",
+      "supplier_id": "SUP-T3-105",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-105-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-105-T2T1",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-105-T2T1",
+      "supplier_id": "SUP-T2-105",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-105-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-105-T1MFG",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-105-T1MFG",
+      "supplier_id": "SUP-T1-105",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-105-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C01",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C01",
+      "supplier_id": "SUP-T1-001",
+      "material_id": "MAT-001",
+      "batch_id": "BATCH-301",
+      "issue_date": "2026-11-11",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C01",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C01-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T1-001/2026/0001",
+      "supplier_id": "SUP-T1-001",
+      "material_id": "MAT-001",
+      "batch_id": "BATCH-301",
+      "issue_date": "2026-09-09",
+      "expiry_date": "2028-09-01",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C01-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C01-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T1-001/2026/0001",
+      "supplier_id": "SUP-T1-001",
+      "material_id": "MAT-001",
+      "batch_id": "BATCH-301",
+      "issue_date": "2026-09-09",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C01-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C01-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T1-001/0001",
+      "supplier_id": "SUP-T1-001",
+      "material_id": "MAT-001",
+      "batch_id": "",
+      "issue_date": "2025-03-10",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C01-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C02",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C02",
+      "supplier_id": "SUP-T1-002",
+      "material_id": "MAT-002",
+      "batch_id": "BATCH-302",
+      "issue_date": "2026-12-02",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C02",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C02-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T1-002/2024/0002",
+      "supplier_id": "SUP-T1-002",
+      "material_id": "MAT-002",
+      "batch_id": "BATCH-302",
+      "issue_date": "2024-10-08",
+      "expiry_date": "2026-09-30",
+      "document_status": "EXPIRED"
+    },
+    "source_document_id": "DOC-C02-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C02-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T1-002/2024/0002",
+      "supplier_id": "SUP-T1-002",
+      "material_id": "MAT-002",
+      "batch_id": "BATCH-302",
+      "issue_date": "2024-10-08",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C02-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C02-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T1-002/0002",
+      "supplier_id": "SUP-T1-002",
+      "material_id": "MAT-002",
+      "batch_id": "",
+      "issue_date": "2025-03-19",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C02-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C03",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C03",
+      "supplier_id": "SUP-T1-003",
+      "material_id": "MAT-003",
+      "batch_id": "BATCH-303",
+      "issue_date": "2026-11-13",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C03",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C03-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T1-003/2026/0003",
+      "supplier_id": "SUP-T1-003",
+      "material_id": "MAT-003",
+      "batch_id": "",
+      "issue_date": "2026-09-11",
+      "expiry_date": "2028-09-03",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C03-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C03-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T1-003/2026/0003",
+      "supplier_id": "SUP-T1-003",
+      "material_id": "MAT-003",
+      "batch_id": "BATCH-303",
+      "issue_date": "2026-09-11",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C03-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C03-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T1-003/0003",
+      "supplier_id": "SUP-T1-003",
+      "material_id": "MAT-003",
+      "batch_id": "",
+      "issue_date": "2025-03-28",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C03-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C04",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C04",
+      "supplier_id": "SUP-T1-004",
+      "material_id": "MAT-004",
+      "batch_id": "BATCH-304",
+      "issue_date": "2026-11-14",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C04",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C04-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T1-004/2026/0004",
+      "supplier_id": "SUP-T1-004",
+      "material_id": "MAT-004",
+      "batch_id": "BATCH-304",
+      "issue_date": "2026-09-12",
+      "expiry_date": "2028-09-04",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C04-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C04-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T1-004/2026/0004",
+      "supplier_id": "SUP-T1-004",
+      "material_id": "MAT-004",
+      "batch_id": "BATCH-304",
+      "issue_date": "2026-09-12",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C04-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C04-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T1-004/0004",
+      "supplier_id": "SUP-T1-004",
+      "material_id": "MAT-004",
+      "batch_id": "",
+      "issue_date": "2025-04-06",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C04-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C05",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C05",
+      "supplier_id": "SUP-T1-005",
+      "material_id": "MAT-005",
+      "batch_id": "BATCH-305",
+      "issue_date": "2026-11-15",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C05",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C05-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T1-005/2026/0005",
+      "supplier_id": "SUP-T1-005",
+      "material_id": "MAT-005",
+      "batch_id": "BATCH-305",
+      "issue_date": "2026-09-13",
+      "expiry_date": "2028-09-05",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C05-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C05-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T1-005/2026/0005",
+      "supplier_id": "SUP-T1-005",
+      "material_id": "MAT-005",
+      "batch_id": "BATCH-305",
+      "issue_date": "2026-09-13",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C05-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C05-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T1-005/0005",
+      "supplier_id": "SUP-T1-005",
+      "material_id": "MAT-005",
+      "batch_id": "",
+      "issue_date": "2025-04-15",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C05-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C06",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C06",
+      "supplier_id": "SUP-T1-006",
+      "material_id": "MAT-006",
+      "batch_id": "BATCH-306",
+      "issue_date": "2026-11-16",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C06",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C06-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T1-006/2026/0006",
+      "supplier_id": "SUP-T1-006",
+      "material_id": "MAT-006",
+      "batch_id": "BATCH-306",
+      "issue_date": "2026-09-14",
+      "expiry_date": "2028-09-06",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C06-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C06-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T1-006/2026/0006",
+      "supplier_id": "SUP-T1-006",
+      "material_id": "MAT-006",
+      "batch_id": "BATCH-306",
+      "issue_date": "2026-09-14",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C06-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C06-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T1-006/0006",
+      "supplier_id": "SUP-T1-006",
+      "material_id": "MAT-006",
+      "batch_id": "",
+      "issue_date": "2025-04-24",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C06-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C07",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C07",
+      "supplier_id": "SUP-T1-001",
+      "material_id": "MAT-001",
+      "batch_id": "BATCH-307",
+      "issue_date": "2026-11-17",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C07",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C07-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T1-001/2026/0007",
+      "supplier_id": "SUP-T1-001",
+      "material_id": "MAT-001",
+      "batch_id": "BATCH-307",
+      "issue_date": "2026-09-15",
+      "expiry_date": "2028-09-07",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C07-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C07-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T1-001/2026/0007",
+      "supplier_id": "SUP-T1-001",
+      "material_id": "MAT-001",
+      "batch_id": "BATCH-307",
+      "issue_date": "2026-09-15",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C07-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C07-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T1-001/0007",
+      "supplier_id": "SUP-T1-001",
+      "material_id": "MAT-001",
+      "batch_id": "",
+      "issue_date": "2025-05-03",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C07-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C08",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C08",
+      "supplier_id": "SUP-T1-002",
+      "material_id": "MAT-002",
+      "batch_id": "BATCH-308",
+      "issue_date": "2026-11-18",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C08",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C08-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T1-002/2026/0008",
+      "supplier_id": "SUP-T1-002",
+      "material_id": "MAT-002",
+      "batch_id": "BATCH-308",
+      "issue_date": "2026-09-16",
+      "expiry_date": "2028-09-08",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C08-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C08-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T1-002/2026/0008",
+      "supplier_id": "SUP-T1-002",
+      "material_id": "MAT-002",
+      "batch_id": "BATCH-308",
+      "issue_date": "2026-09-16",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C08-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C08-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T1-002/0008",
+      "supplier_id": "SUP-T1-002",
+      "material_id": "MAT-002",
+      "batch_id": "",
+      "issue_date": "2025-05-12",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C08-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C14",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C14",
+      "supplier_id": "SUP-T1-105",
+      "material_id": "MAT-008",
+      "batch_id": "BATCH-701",
+      "issue_date": "2026-11-24",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C14",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C14-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T1-105/2026/0009",
+      "supplier_id": "SUP-T1-105",
+      "material_id": "MAT-008",
+      "batch_id": "BATCH-701",
+      "issue_date": "2026-09-22",
+      "expiry_date": "2028-09-14",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C14-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C14-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T1-105/2026/0009",
+      "supplier_id": "SUP-T1-105",
+      "material_id": "MAT-008",
+      "batch_id": "BATCH-701",
+      "issue_date": "2026-09-22",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C14-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C14-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T1-105/0009",
+      "supplier_id": "SUP-T1-105",
+      "material_id": "MAT-008",
+      "batch_id": "",
+      "issue_date": "2025-07-05",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C14-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C09-H1-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T3-101/2026/0010",
+      "supplier_id": "SUP-T3-101",
+      "material_id": "MAT-005",
+      "batch_id": "BATCH-401",
+      "issue_date": "2026-08-04",
+      "expiry_date": "2028-07-27",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C09-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C09-H1-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T3-101/2026/0010",
+      "supplier_id": "SUP-T3-101",
+      "material_id": "MAT-005",
+      "batch_id": "BATCH-401",
+      "issue_date": "2026-08-05",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C09-H1-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C09-H1-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T3-101/0010",
+      "supplier_id": "SUP-T3-101",
+      "material_id": "MAT-005",
+      "batch_id": "",
+      "issue_date": "2025-04-10",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C09-H1-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C09-H1",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C09-H1",
+      "supplier_id": "SUP-T3-101",
+      "material_id": "MAT-005",
+      "batch_id": "BATCH-401",
+      "issue_date": "2026-08-11",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C09-H1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C09-H2-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T2-101/2026/0011",
+      "supplier_id": "SUP-T2-101",
+      "material_id": "MAT-005",
+      "batch_id": "BATCH-401",
+      "issue_date": "2026-08-04",
+      "expiry_date": "2028-07-27",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C09-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C09-H2-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T2-101/2026/0011",
+      "supplier_id": "SUP-T2-101",
+      "material_id": "MAT-005",
+      "batch_id": "BATCH-401",
+      "issue_date": "2026-08-05",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C09-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C09-H2-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T2-101/0011",
+      "supplier_id": "SUP-T2-101",
+      "material_id": "MAT-005",
+      "batch_id": "",
+      "issue_date": "2025-04-10",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C09-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C09-H2",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C09-H2",
+      "supplier_id": "SUP-T2-101",
+      "material_id": "MAT-005",
+      "batch_id": "BATCH-401",
+      "issue_date": "2026-08-22",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C09-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C09-H3-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T1-101/2026/0012",
+      "supplier_id": "SUP-T1-101",
+      "material_id": "MAT-005",
+      "batch_id": "BATCH-401",
+      "issue_date": "2026-08-04",
+      "expiry_date": "2028-07-27",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C09-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C09-H3-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T1-101/2026/0012",
+      "supplier_id": "SUP-T1-101",
+      "material_id": "MAT-005",
+      "batch_id": "BATCH-401",
+      "issue_date": "2026-08-05",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C09-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C09-H3-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T1-101/0012",
+      "supplier_id": "SUP-T1-101",
+      "material_id": "MAT-005",
+      "batch_id": "",
+      "issue_date": "2025-04-10",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C09-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C09-H3",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C09-H3",
+      "supplier_id": "SUP-T1-101",
+      "material_id": "MAT-005",
+      "batch_id": "BATCH-401",
+      "issue_date": "2026-09-06",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C09-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-C09-T3T2",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-C09-T3T2",
+      "supplier_id": "SUP-T3-101",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-C09-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-C09-T2T1",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-C09-T2T1",
+      "supplier_id": "SUP-T2-101",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-C09-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-C09-T1MFG",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-C09-T1MFG",
+      "supplier_id": "SUP-T1-101",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-C09-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C10-H1-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T3-102/2026/0013",
+      "supplier_id": "SUP-T3-102",
+      "material_id": "MAT-001",
+      "batch_id": "BATCH-101",
+      "issue_date": "2026-08-07",
+      "expiry_date": "2028-07-27",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C10-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C10-H1-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T3-102/2026/0013",
+      "supplier_id": "SUP-T3-102",
+      "material_id": "MAT-001",
+      "batch_id": "BATCH-101",
+      "issue_date": "2026-08-08",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C10-H1-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C10-H1-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T3-102/0013",
+      "supplier_id": "SUP-T3-102",
+      "material_id": "MAT-001",
+      "batch_id": "",
+      "issue_date": "2025-04-11",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C10-H1-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C10-H1",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C10-H1",
+      "supplier_id": "SUP-T3-102",
+      "material_id": "MAT-001",
+      "batch_id": "BATCH-101",
+      "issue_date": "2026-08-14",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C10-H1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C10-H2-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T2-102/2026/0014",
+      "supplier_id": "SUP-T2-102",
+      "material_id": "MAT-001",
+      "batch_id": "BATCH-101",
+      "issue_date": "2026-08-07",
+      "expiry_date": "2028-07-27",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C10-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C10-H2-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T2-102/2026/0014",
+      "supplier_id": "SUP-T2-102",
+      "material_id": "MAT-001",
+      "batch_id": "BATCH-101",
+      "issue_date": "2026-08-08",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C10-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C10-H2-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T2-102/0014",
+      "supplier_id": "SUP-T2-102",
+      "material_id": "MAT-001",
+      "batch_id": "",
+      "issue_date": "2025-04-11",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C10-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C10-H2",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C10-H2",
+      "supplier_id": "SUP-T2-102",
+      "material_id": "MAT-001",
+      "batch_id": "BATCH-101",
+      "issue_date": "2026-08-25",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C10-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C10-H3-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T1-102/2026/0015",
+      "supplier_id": "SUP-T1-102",
+      "material_id": "MAT-001",
+      "batch_id": "BATCH-205",
+      "issue_date": "2026-09-11",
+      "expiry_date": "2028-09-03",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C10-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C10-H3-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T1-102/2026/0015",
+      "supplier_id": "SUP-T1-102",
+      "material_id": "MAT-001",
+      "batch_id": "BATCH-205",
+      "issue_date": "2026-09-12",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C10-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C10-H3-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T1-102/0015",
+      "supplier_id": "SUP-T1-102",
+      "material_id": "MAT-001",
+      "batch_id": "",
+      "issue_date": "2025-04-11",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C10-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C10-H3",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C10-H3",
+      "supplier_id": "SUP-T1-102",
+      "material_id": "MAT-001",
+      "batch_id": "BATCH-205",
+      "issue_date": "2026-09-09",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C10-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-C10-T3T2",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-C10-T3T2",
+      "supplier_id": "SUP-T3-102",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-C10-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-C10-T2T1",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-C10-T2T1",
+      "supplier_id": "SUP-T2-102",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-C10-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-C10-T1MFG",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-C10-T1MFG",
+      "supplier_id": "SUP-T1-102",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-C10-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C11-H1-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T3-103/2026/0016",
+      "supplier_id": "SUP-T3-103",
+      "material_id": "MAT-004",
+      "batch_id": "BATCH-501",
+      "issue_date": "2026-08-10",
+      "expiry_date": "2028-08-02",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C11-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C11-H1-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T3-103/2026/0016",
+      "supplier_id": "SUP-T3-103",
+      "material_id": "MAT-004",
+      "batch_id": "BATCH-501",
+      "issue_date": "2026-08-11",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C11-H1-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C11-H1-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T3-103/0016",
+      "supplier_id": "SUP-T3-103",
+      "material_id": "MAT-004",
+      "batch_id": "",
+      "issue_date": "2025-04-12",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C11-H1-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C11-H2-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T2-103/2026/0017",
+      "supplier_id": "SUP-T2-103",
+      "material_id": "MAT-004",
+      "batch_id": "BATCH-501",
+      "issue_date": "2026-08-10",
+      "expiry_date": "2028-08-02",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C11-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C11-H2-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T2-103/2026/0017",
+      "supplier_id": "SUP-T2-103",
+      "material_id": "MAT-004",
+      "batch_id": "BATCH-501",
+      "issue_date": "2026-08-11",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C11-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C11-H2-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T2-103/0017",
+      "supplier_id": "SUP-T2-103",
+      "material_id": "MAT-004",
+      "batch_id": "",
+      "issue_date": "2025-04-12",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C11-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C11-H2",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C11-H2",
+      "supplier_id": "SUP-T2-103",
+      "material_id": "MAT-004",
+      "batch_id": "BATCH-501",
+      "issue_date": "2026-08-28",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C11-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C11-H3-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T1-103/2026/0018",
+      "supplier_id": "SUP-T1-103",
+      "material_id": "MAT-004",
+      "batch_id": "BATCH-501",
+      "issue_date": "2026-08-10",
+      "expiry_date": "2028-08-02",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C11-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C11-H3-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T1-103/2026/0018",
+      "supplier_id": "SUP-T1-103",
+      "material_id": "MAT-004",
+      "batch_id": "BATCH-501",
+      "issue_date": "2026-08-11",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C11-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C11-H3-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T1-103/0018",
+      "supplier_id": "SUP-T1-103",
+      "material_id": "MAT-004",
+      "batch_id": "",
+      "issue_date": "2025-04-12",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C11-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C11-H3",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C11-H3",
+      "supplier_id": "SUP-T1-103",
+      "material_id": "MAT-004",
+      "batch_id": "BATCH-501",
+      "issue_date": "2026-09-12",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C11-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-C11-T2T1",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-C11-T2T1",
+      "supplier_id": "SUP-T2-103",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-C11-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-C11-T1MFG",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-C11-T1MFG",
+      "supplier_id": "SUP-T1-103",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-C11-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C12-H1-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T3-104/2026/0019",
+      "supplier_id": "SUP-T3-104",
+      "material_id": "MAT-002",
+      "batch_id": "BATCH-601",
+      "issue_date": "2026-08-13",
+      "expiry_date": "2028-08-05",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C12-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C12-H1-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T3-104/2026/0019",
+      "supplier_id": "SUP-T3-104",
+      "material_id": "MAT-002",
+      "batch_id": "BATCH-601",
+      "issue_date": "2026-08-14",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C12-H1-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C12-H1-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T3-104/0019",
+      "supplier_id": "SUP-T3-104",
+      "material_id": "MAT-002",
+      "batch_id": "",
+      "issue_date": "2025-04-13",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C12-H1-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C12-H1",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C12-H1",
+      "supplier_id": "SUP-T3-104",
+      "material_id": "MAT-002",
+      "batch_id": "BATCH-601",
+      "issue_date": "2026-08-20",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C12-H1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C12-H2-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T2-104/2026/0020",
+      "supplier_id": "SUP-T2-104",
+      "material_id": "MAT-002",
+      "batch_id": "BATCH-601",
+      "issue_date": "2026-08-13",
+      "expiry_date": "2028-08-05",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C12-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C12-H2-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T2-104/2026/0020",
+      "supplier_id": "SUP-T2-104",
+      "material_id": "MAT-002",
+      "batch_id": "BATCH-601",
+      "issue_date": "2026-08-14",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C12-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C12-H2-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T2-104/0020",
+      "supplier_id": "SUP-T2-104",
+      "material_id": "MAT-002",
+      "batch_id": "",
+      "issue_date": "2025-04-13",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C12-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C12-H2",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C12-H2",
+      "supplier_id": "SUP-T2-104",
+      "material_id": "MAT-002",
+      "batch_id": "BATCH-601",
+      "issue_date": "2026-08-31",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C12-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C12-H3-COA",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoA",
+      "document_number": "COA/-T1-104/2026/0021",
+      "supplier_id": "SUP-T1-104",
+      "material_id": "MAT-007",
+      "batch_id": "BATCH-601",
+      "issue_date": "2026-08-13",
+      "expiry_date": "2028-08-05",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C12-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C12-H3-COO",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "CoO",
+      "document_number": "COO/-T1-104/2026/0021",
+      "supplier_id": "SUP-T1-104",
+      "material_id": "MAT-007",
+      "batch_id": "BATCH-601",
+      "issue_date": "2026-08-14",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C12-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-C12-H3-SDS",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SDS",
+      "document_number": "SDS/-T1-104/0021",
+      "supplier_id": "SUP-T1-104",
+      "material_id": "MAT-007",
+      "batch_id": "",
+      "issue_date": "2025-04-13",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-C12-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-DN-SHP-C12-H3",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "DELIVERY_NOTE",
+      "document_number": "DN-SHP-C12-H3",
+      "supplier_id": "SUP-T1-104",
+      "material_id": "MAT-007",
+      "batch_id": "BATCH-601",
+      "issue_date": "2026-09-15",
+      "expiry_date": "",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-DN-SHP-C12-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-C12-T3T2",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-C12-T3T2",
+      "supplier_id": "SUP-T3-104",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-C12-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-C12-T2T1",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-C12-T2T1",
+      "supplier_id": "SUP-T2-104",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-C12-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DOC-SA-C12-T1MFG",
+    "node_type": "Document",
+    "properties": {
+      "document_type": "SUPPLY_AGREEMENT",
+      "document_number": "SA-C12-T1MFG",
+      "supplier_id": "SUP-T1-104",
+      "material_id": "",
+      "batch_id": "",
+      "issue_date": "2025-01-01",
+      "expiry_date": "2027-12-31",
+      "document_status": "ACTIVE"
+    },
+    "source_document_id": "DOC-SA-C12-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "REG-FDA-Q7",
+    "node_type": "Regulation",
+    "properties": {
+      "title": "Q7 Good Manufacturing Practice Guidance for Active Pharmaceutical Ingredients",
+      "issuing_authority": "FDA / ICH",
+      "jurisdiction": "US/International"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "REG-ICH-Q10",
+    "node_type": "Regulation",
+    "properties": {
+      "title": "ICH Q10 Pharmaceutical Quality System",
+      "issuing_authority": "ICH",
+      "jurisdiction": "International"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "REG-ICH-Q9",
+    "node_type": "Regulation",
+    "properties": {
+      "title": "ICH Q9 Quality Risk Management",
+      "issuing_authority": "ICH",
+      "jurisdiction": "International"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "REG-SYN-SDS-16",
+    "node_type": "Regulation",
+    "properties": {
+      "title": "Synthetic demo rule: 16-section SDS structure (replace with UN GHS / OSHA HCS source)",
+      "issuing_authority": "INTERNAL_DEMO",
+      "jurisdiction": "INTERNAL"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "REG-SYN-COO-001",
+    "node_type": "Regulation",
+    "properties": {
+      "title": "Synthetic demo policy: certificate of origin consistency",
+      "issuing_authority": "INTERNAL_DEMO",
+      "jurisdiction": "INTERNAL"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "REG-SYN-COA-001",
+    "node_type": "Regulation",
+    "properties": {
+      "title": "Synthetic demo policy: CoA mandatory fields and validity",
+      "issuing_authority": "INTERNAL_DEMO",
+      "jurisdiction": "INTERNAL"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "REG-SYN-TIER-001",
+    "node_type": "Regulation",
+    "properties": {
+      "title": "Synthetic demo policy: tier-wise traceability and review handling",
+      "issuing_authority": "INTERNAL_DEMO",
+      "jurisdiction": "INTERNAL"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "REG-SYN-SPEC-DEMO",
+    "node_type": "Regulation",
+    "properties": {
+      "title": "Synthetic demo material specification set DEMO-2026.1",
+      "issuing_authority": "INTERNAL_DEMO",
+      "jurisdiction": "INTERNAL"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "FND-C02-001",
+    "node_type": "Finding",
+    "properties": {
+      "rule_id": "RULE-COA-004",
+      "severity": "CRITICAL",
+      "finding_code": "COA_EXPIRED",
+      "observed_value": "2026-09-30",
+      "expected_requirement": "expiry_date >= 2026-12-20 (verification date)",
+      "review_status": "OPEN"
+    },
+    "source_document_id": "DOC-C02-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "FND-C03-001",
+    "node_type": "Finding",
+    "properties": {
+      "rule_id": "RULE-COA-003",
+      "severity": "CRITICAL",
+      "finding_code": "MISSING_MANDATORY_FIELD",
+      "observed_value": "",
+      "expected_requirement": "batch_id is mandatory (REG-Q7 section 11.4 / CHK-SYN-COA-FIELDS)",
+      "review_status": "OPEN"
+    },
+    "source_document_id": "DOC-C03-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "FND-C04-001",
+    "node_type": "Finding",
+    "properties": {
+      "rule_id": "RULE-COA-005",
+      "severity": "CRITICAL",
+      "finding_code": "TEST_OUT_OF_SPECIFICATION",
+      "observed_value": "3.6 %",
+      "expected_requirement": "4.0 - 5.0 % (SPEC-MAT-004-02)",
+      "review_status": "OPEN"
+    },
+    "source_document_id": "DOC-C04-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "FND-C06-001",
+    "node_type": "Finding",
+    "properties": {
+      "rule_id": "RULE-COO-002",
+      "severity": "CRITICAL",
+      "finding_code": "COUNTRY_OF_ORIGIN_MISMATCH",
+      "observed_value": "CoO=India vs CoA site=USA, batch_master=USA",
+      "expected_requirement": "Country of origin must be consistent across verified sources or explained by a correction",
+      "review_status": "OPEN"
+    },
+    "source_document_id": "DOC-C06-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "FND-C08-001",
+    "node_type": "Finding",
+    "properties": {
+      "rule_id": "RULE-SDS-002",
+      "severity": "MAJOR",
+      "finding_code": "MISSING_SDS_SECTION",
+      "observed_value": "absent (15 of 16 sections)",
+      "expected_requirement": "All 16 sections required (CHK-SYN-SDS-16 / REG-SYN-SDS-16)",
+      "review_status": "OPEN"
+    },
+    "source_document_id": "DOC-C08-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "FND-C14-001",
+    "node_type": "Finding",
+    "properties": {
+      "rule_id": "RULE-REG-001",
+      "severity": "MAJOR",
+      "finding_code": "SPECIFICATION_SOURCE_UNAVAILABLE",
+      "observed_value": "no rows",
+      "expected_requirement": "A verified specification/source must be supplied by an authorized user",
+      "review_status": "PENDING_REVIEW"
+    },
+    "source_document_id": "DOC-C14-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "FND-C10-001",
+    "node_type": "Finding",
+    "properties": {
+      "rule_id": "RULE-TIER-002",
+      "severity": "CRITICAL",
+      "finding_code": "BATCH_NUMBER_MISMATCH",
+      "observed_value": "Tier-3=BATCH-101; Tier-2=BATCH-101; Tier-1=BATCH-205; Manufacturer=BATCH-205",
+      "expected_requirement": "Batch identity retained across tiers unless documented transformation exists",
+      "review_status": "OPEN"
+    },
+    "source_document_id": "DOC-C10-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "FND-C10-002",
+    "node_type": "Finding",
+    "properties": {
+      "rule_id": "RULE-TIER-004",
+      "severity": "CRITICAL",
+      "finding_code": "MISSING_TRANSFORMATION_EVIDENCE",
+      "observed_value": "no TRANSFORMATION_RECORD for BATCH-101/BATCH-205",
+      "expected_requirement": "Documented transformation/relabelling evidence required when batch id changes",
+      "review_status": "OPEN"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "FND-C11-001",
+    "node_type": "Finding",
+    "properties": {
+      "rule_id": "RULE-TIER-001",
+      "severity": "MAJOR",
+      "finding_code": "UNVERIFIED_SUPPLIER_RELATIONSHIP",
+      "observed_value": "no row for SUP-T3-103 -> SUP-T2-103",
+      "expected_requirement": "Documented supply relationship (e.g., supply agreement) between adjacent tiers",
+      "review_status": "PENDING_REVIEW"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "FND-C12-001",
+    "node_type": "Finding",
+    "properties": {
+      "rule_id": "RULE-TIER-003",
+      "severity": "CRITICAL",
+      "finding_code": "MATERIAL_MISMATCH_ACROSS_TIERS",
+      "observed_value": "Tier-3=MAT-002; Tier-2=MAT-002; Tier-1=MAT-007",
+      "expected_requirement": "Material identity must be consistent across tiers for the same batch",
+      "review_status": "OPEN"
+    },
+    "source_document_id": "DOC-C12-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DEC-C01",
+    "node_type": "Decision",
+    "properties": {
+      "decision_status": "COMPLIANT",
+      "decision_reason": "All applicable CoA/CoO/SDS and tier checks passed.",
+      "decision_timestamp": "2026-12-20T09:01:30Z",
+      "rule_set_version": "RS-DEMO-1.0"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DEC-C02",
+    "node_type": "Decision",
+    "properties": {
+      "decision_status": "NON_COMPLIANT",
+      "decision_reason": "BLOCK: required CoA is expired.",
+      "decision_timestamp": "2026-12-20T09:02:30Z",
+      "rule_set_version": "RS-DEMO-1.0"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DEC-C03",
+    "node_type": "Decision",
+    "properties": {
+      "decision_status": "NON_COMPLIANT",
+      "decision_reason": "BLOCK: mandatory CoA field batch_id missing.",
+      "decision_timestamp": "2026-12-20T09:03:30Z",
+      "rule_set_version": "RS-DEMO-1.0"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DEC-C04",
+    "node_type": "Decision",
+    "properties": {
+      "decision_status": "NON_COMPLIANT",
+      "decision_reason": "BLOCK: Magnesium content 3.6 % outside 4.0-5.0 %. Note: CoA self-reports 'Complies'; engine must recompute.",
+      "decision_timestamp": "2026-12-20T09:04:30Z",
+      "rule_set_version": "RS-DEMO-1.0"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DEC-C05",
+    "node_type": "Decision",
+    "properties": {
+      "decision_status": "COMPLIANT",
+      "decision_reason": "All applicable CoA/CoO/SDS and tier checks passed.",
+      "decision_timestamp": "2026-12-20T09:05:30Z",
+      "rule_set_version": "RS-DEMO-1.0"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DEC-C06",
+    "node_type": "Decision",
+    "properties": {
+      "decision_status": "NON_COMPLIANT",
+      "decision_reason": "BLOCK: unexplained country-of-origin conflict (India vs USA).",
+      "decision_timestamp": "2026-12-20T09:06:30Z",
+      "rule_set_version": "RS-DEMO-1.0"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DEC-C07",
+    "node_type": "Decision",
+    "properties": {
+      "decision_status": "COMPLIANT",
+      "decision_reason": "All applicable CoA/CoO/SDS and tier checks passed.",
+      "decision_timestamp": "2026-12-20T09:07:30Z",
+      "rule_set_version": "RS-DEMO-1.0"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DEC-C08",
+    "node_type": "Decision",
+    "properties": {
+      "decision_status": "NON_COMPLIANT",
+      "decision_reason": "BLOCK: SDS missing section 9.",
+      "decision_timestamp": "2026-12-20T09:08:30Z",
+      "rule_set_version": "RS-DEMO-1.0"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DEC-C14",
+    "node_type": "Decision",
+    "properties": {
+      "decision_status": "REVIEW_REQUIRED",
+      "decision_reason": "HOLD: specification source unavailable; authorized user must provide verified source.",
+      "decision_timestamp": "2026-12-20T09:14:30Z",
+      "rule_set_version": "RS-DEMO-1.0"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DEC-C09",
+    "node_type": "Decision",
+    "properties": {
+      "decision_status": "COMPLIANT",
+      "decision_reason": "All three supplier relationships verified; batch, material and documents consistent across tiers.",
+      "decision_timestamp": "2026-12-20T09:09:30Z",
+      "rule_set_version": "RS-DEMO-1.0"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DEC-C10",
+    "node_type": "Decision",
+    "properties": {
+      "decision_status": "NON_COMPLIANT",
+      "decision_reason": "BLOCK: Tier-2 BATCH-101 vs Tier-1 BATCH-205 with no transformation evidence; shipment progression blocked.",
+      "decision_timestamp": "2026-12-20T09:10:30Z",
+      "rule_set_version": "RS-DEMO-1.0"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DEC-C11",
+    "node_type": "Decision",
+    "properties": {
+      "decision_status": "REVIEW_REQUIRED",
+      "decision_reason": "HOLD: Tier-3 to Tier-2 relationship evidence unavailable; verification held for review.",
+      "decision_timestamp": "2026-12-20T09:11:30Z",
+      "rule_set_version": "RS-DEMO-1.0"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "node_id": "DEC-C12",
+    "node_type": "Decision",
+    "properties": {
+      "decision_status": "NON_COMPLIANT",
+      "decision_reason": "BLOCK: confirmed material mismatch at Tier-1 (MAT-002 vs MAT-007).",
+      "decision_timestamp": "2026-12-20T09:12:30Z",
+      "rule_set_version": "RS-DEMO-1.0"
+    },
+    "source_document_id": "",
+    "verification_status": "VERIFIED"
+  }
+]

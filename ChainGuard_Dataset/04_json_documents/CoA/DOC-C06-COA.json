@@ -1,0 +1,66 @@
+{
+  "document_type": "CoA",
+  "document_id": "DOC-C06-COA",
+  "supplier_id": "SUP-T1-006",
+  "material_id": "MAT-006",
+  "batch_id": "BATCH-306",
+  "certificate_number": "COA/-T1-006/2026/0006",
+  "issue_date": "2026-09-14",
+  "manufacturing_date": "2026-09-07",
+  "expiry_date": "2028-09-06",
+  "tests": [
+    {
+      "test_name": "Loss on drying",
+      "method": "Gravimetric",
+      "specification": "NMT 15.0 %",
+      "acceptance_min": null,
+      "acceptance_max": 15.0,
+      "unit": "%",
+      "result_value": 12.08,
+      "result_text": "12.08 %",
+      "conforms": true
+    },
+    {
+      "test_name": "pH of suspension",
+      "method": "Potentiometry",
+      "specification": "4.0 - 7.0 pH",
+      "acceptance_min": 4.0,
+      "acceptance_max": 7.0,
+      "unit": "pH",
+      "result_value": 5.45,
+      "result_text": "5.45 pH",
+      "conforms": true
+    },
+    {
+      "test_name": "Sulfated ash",
+      "method": "Gravimetric",
+      "specification": "NMT 0.6 %",
+      "acceptance_min": null,
+      "acceptance_max": 0.6,
+      "unit": "%",
+      "result_value": 0.18,
+      "result_text": "0.18 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Identification",
+      "method": "IR spectroscopy",
+      "specification": "Conforms to reference spectrum",
+      "acceptance_min": null,
+      "acceptance_max": null,
+      "unit": "qualitative",
+      "result_value": null,
+      "result_text": "Conforms",
+      "conforms": true
+    }
+  ],
+  "reported_conclusion": "Complies",
+  "manufacturing_site": {
+    "name": "Atlantic Starch and Derivatives Inc",
+    "country": "USA"
+  },
+  "released_by": "Dr. Katrin Vogel",
+  "remarks": "Batch BATCH-306 of Maize Starch was manufactured at Atlantic Starch and Derivatives Inc (USA) on 07 September 2026 and released by QA on 14 September 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C06-COA",
+  "verification_status": "VERIFIED"
+}

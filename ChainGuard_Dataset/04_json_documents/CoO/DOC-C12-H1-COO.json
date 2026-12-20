@@ -1,0 +1,26 @@
+{
+  "document_type": "CoO",
+  "document_id": "DOC-C12-H1-COO",
+  "supplier_id": "SUP-T3-104",
+  "material_id": "MAT-002",
+  "batch_id": "BATCH-601",
+  "certificate_number": "COO/-T3-104/2026/0019",
+  "country_of_origin": "United Kingdom",
+  "exporter_name": "Cambrian Dairy Solids Ltd",
+  "producer_name": "Cambrian Dairy Solids Ltd",
+  "issue_date": "2026-08-14",
+  "origin_evidence": [
+    {
+      "evidence_type": "PRODUCER_DECLARATION",
+      "reference": "PD-DOC-C12-H1-COO"
+    },
+    {
+      "evidence_type": "MANUFACTURING_RECORD_REFERENCE",
+      "reference": "MR-BATCH-601"
+    }
+  ],
+  "origin_explanation": "",
+  "remarks": "Lactose Monohydrate produced by Cambrian Dairy Solids Ltd in United Kingdom; exported by Cambrian Dairy Solids Ltd on 14 August 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C12-H1-COO",
+  "verification_status": "VERIFIED"
+}

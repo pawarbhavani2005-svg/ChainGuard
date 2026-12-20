@@ -1,0 +1,14 @@
+﻿node_id,decision_reason,decision_status,decision_timestamp,rule_set_version
+DEC-C01,All applicable CoA/CoO/SDS and tier checks passed.,COMPLIANT,2026-12-20T09:01:30Z,RS-DEMO-1.0
+DEC-C02,BLOCK: required CoA is expired.,NON_COMPLIANT,2026-12-20T09:02:30Z,RS-DEMO-1.0
+DEC-C03,BLOCK: mandatory CoA field batch_id missing.,NON_COMPLIANT,2026-12-20T09:03:30Z,RS-DEMO-1.0
+DEC-C04,BLOCK: Magnesium content 3.6 % outside 4.0-5.0 %. Note: CoA self-reports 'Complies'; engine must recompute.,NON_COMPLIANT,2026-12-20T09:04:30Z,RS-DEMO-1.0
+DEC-C05,All applicable CoA/CoO/SDS and tier checks passed.,COMPLIANT,2026-12-20T09:05:30Z,RS-DEMO-1.0
+DEC-C06,BLOCK: unexplained country-of-origin conflict (India vs USA).,NON_COMPLIANT,2026-12-20T09:06:30Z,RS-DEMO-1.0
+DEC-C07,All applicable CoA/CoO/SDS and tier checks passed.,COMPLIANT,2026-12-20T09:07:30Z,RS-DEMO-1.0
+DEC-C08,BLOCK: SDS missing section 9.,NON_COMPLIANT,2026-12-20T09:08:30Z,RS-DEMO-1.0
+DEC-C14,HOLD: specification source unavailable; authorized user must provide verified source.,REVIEW_REQUIRED,2026-12-20T09:14:30Z,RS-DEMO-1.0
+DEC-C09,"All three supplier relationships verified; batch, material and documents consistent across tiers.",COMPLIANT,2026-12-20T09:09:30Z,RS-DEMO-1.0
+DEC-C10,BLOCK: Tier-2 BATCH-101 vs Tier-1 BATCH-205 with no transformation evidence; shipment progression blocked.,NON_COMPLIANT,2026-12-20T09:10:30Z,RS-DEMO-1.0
+DEC-C11,HOLD: Tier-3 to Tier-2 relationship evidence unavailable; verification held for review.,REVIEW_REQUIRED,2026-12-20T09:11:30Z,RS-DEMO-1.0
+DEC-C12,BLOCK: confirmed material mismatch at Tier-1 (MAT-002 vs MAT-007).,NON_COMPLIANT,2026-12-20T09:12:30Z,RS-DEMO-1.0

@@ -1,0 +1,77 @@
+{
+  "document_type": "CoA",
+  "document_id": "DOC-C01-COA",
+  "supplier_id": "SUP-T1-001",
+  "material_id": "MAT-001",
+  "batch_id": "BATCH-301",
+  "certificate_number": "COA/-T1-001/2026/0001",
+  "issue_date": "2026-09-09",
+  "manufacturing_date": "2026-09-02",
+  "expiry_date": "2028-09-01",
+  "tests": [
+    {
+      "test_name": "Assay",
+      "method": "HPLC",
+      "specification": "99.0 - 101.0 %",
+      "acceptance_min": 99.0,
+      "acceptance_max": 101.0,
+      "unit": "%",
+      "result_value": 99.41,
+      "result_text": "99.41 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Loss on drying",
+      "method": "Gravimetric",
+      "specification": "NMT 0.5 %",
+      "acceptance_min": null,
+      "acceptance_max": 0.5,
+      "unit": "%",
+      "result_value": 0.21,
+      "result_text": "0.21 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Sulfated ash",
+      "method": "Gravimetric",
+      "specification": "NMT 0.1 %",
+      "acceptance_min": null,
+      "acceptance_max": 0.1,
+      "unit": "%",
+      "result_value": 0.04,
+      "result_text": "0.04 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Heavy metals",
+      "method": "Colorimetric",
+      "specification": "NMT 20 ppm",
+      "acceptance_min": null,
+      "acceptance_max": 20,
+      "unit": "ppm",
+      "result_value": 10.16,
+      "result_text": "10.16 ppm",
+      "conforms": true
+    },
+    {
+      "test_name": "Identification",
+      "method": "IR spectroscopy",
+      "specification": "Conforms to reference spectrum",
+      "acceptance_min": null,
+      "acceptance_max": null,
+      "unit": "qualitative",
+      "result_value": null,
+      "result_text": "Conforms",
+      "conforms": true
+    }
+  ],
+  "reported_conclusion": "Complies",
+  "manufacturing_site": {
+    "name": "Corvane Lifesciences Pvt Ltd",
+    "country": "India"
+  },
+  "released_by": "Dr. Meera Iyer",
+  "remarks": "Batch BATCH-301 of Paracetamol was manufactured at Corvane Lifesciences Pvt Ltd (India) on 02 September 2026 and released by QA on 09 September 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C01-COA",
+  "verification_status": "VERIFIED"
+}

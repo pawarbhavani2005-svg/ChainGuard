@@ -1,0 +1,2954 @@
+[
+  {
+    "edge_id": "EDG-00001",
+    "source_node_id": "SUP-T3-001",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T2-001",
+    "evidence_document_id": "DOC-SA-001-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00002",
+    "source_node_id": "SUP-T3-001",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-001-T3T2",
+    "evidence_document_id": "DOC-SA-001-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00003",
+    "source_node_id": "SUP-T2-001",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T1-001",
+    "evidence_document_id": "DOC-SA-001-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00004",
+    "source_node_id": "SUP-T2-001",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-001-T2T1",
+    "evidence_document_id": "DOC-SA-001-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00005",
+    "source_node_id": "SUP-T1-001",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-MFG-001",
+    "evidence_document_id": "DOC-SA-001-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00006",
+    "source_node_id": "SUP-T1-001",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-001-T1MFG",
+    "evidence_document_id": "DOC-SA-001-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00007",
+    "source_node_id": "SUP-T3-002",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T2-002",
+    "evidence_document_id": "DOC-SA-002-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00008",
+    "source_node_id": "SUP-T3-002",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-002-T3T2",
+    "evidence_document_id": "DOC-SA-002-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00009",
+    "source_node_id": "SUP-T2-002",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T1-002",
+    "evidence_document_id": "DOC-SA-002-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00010",
+    "source_node_id": "SUP-T2-002",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-002-T2T1",
+    "evidence_document_id": "DOC-SA-002-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00011",
+    "source_node_id": "SUP-T1-002",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-MFG-001",
+    "evidence_document_id": "DOC-SA-002-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00012",
+    "source_node_id": "SUP-T1-002",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-002-T1MFG",
+    "evidence_document_id": "DOC-SA-002-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00013",
+    "source_node_id": "SUP-T3-003",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T2-003",
+    "evidence_document_id": "DOC-SA-003-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00014",
+    "source_node_id": "SUP-T3-003",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-003-T3T2",
+    "evidence_document_id": "DOC-SA-003-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00015",
+    "source_node_id": "SUP-T2-003",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T1-003",
+    "evidence_document_id": "DOC-SA-003-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00016",
+    "source_node_id": "SUP-T2-003",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-003-T2T1",
+    "evidence_document_id": "DOC-SA-003-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00017",
+    "source_node_id": "SUP-T1-003",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-MFG-001",
+    "evidence_document_id": "DOC-SA-003-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00018",
+    "source_node_id": "SUP-T1-003",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-003-T1MFG",
+    "evidence_document_id": "DOC-SA-003-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00019",
+    "source_node_id": "SUP-T3-004",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T2-004",
+    "evidence_document_id": "DOC-SA-004-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00020",
+    "source_node_id": "SUP-T3-004",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-004-T3T2",
+    "evidence_document_id": "DOC-SA-004-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00021",
+    "source_node_id": "SUP-T2-004",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T1-004",
+    "evidence_document_id": "DOC-SA-004-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00022",
+    "source_node_id": "SUP-T2-004",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-004-T2T1",
+    "evidence_document_id": "DOC-SA-004-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00023",
+    "source_node_id": "SUP-T1-004",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-MFG-001",
+    "evidence_document_id": "DOC-SA-004-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00024",
+    "source_node_id": "SUP-T1-004",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-004-T1MFG",
+    "evidence_document_id": "DOC-SA-004-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00025",
+    "source_node_id": "SUP-T3-005",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T2-005",
+    "evidence_document_id": "DOC-SA-005-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00026",
+    "source_node_id": "SUP-T3-005",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-005-T3T2",
+    "evidence_document_id": "DOC-SA-005-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00027",
+    "source_node_id": "SUP-T2-005",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T1-005",
+    "evidence_document_id": "DOC-SA-005-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00028",
+    "source_node_id": "SUP-T2-005",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-005-T2T1",
+    "evidence_document_id": "DOC-SA-005-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00029",
+    "source_node_id": "SUP-T1-005",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-MFG-001",
+    "evidence_document_id": "DOC-SA-005-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00030",
+    "source_node_id": "SUP-T1-005",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-005-T1MFG",
+    "evidence_document_id": "DOC-SA-005-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00031",
+    "source_node_id": "SUP-T3-006",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T2-006",
+    "evidence_document_id": "DOC-SA-006-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00032",
+    "source_node_id": "SUP-T3-006",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-006-T3T2",
+    "evidence_document_id": "DOC-SA-006-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00033",
+    "source_node_id": "SUP-T2-006",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T1-006",
+    "evidence_document_id": "DOC-SA-006-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00034",
+    "source_node_id": "SUP-T2-006",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-006-T2T1",
+    "evidence_document_id": "DOC-SA-006-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00035",
+    "source_node_id": "SUP-T1-006",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-MFG-001",
+    "evidence_document_id": "DOC-SA-006-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00036",
+    "source_node_id": "SUP-T1-006",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-006-T1MFG",
+    "evidence_document_id": "DOC-SA-006-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00037",
+    "source_node_id": "SUP-T3-105",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T2-105",
+    "evidence_document_id": "DOC-SA-105-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00038",
+    "source_node_id": "SUP-T3-105",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-105-T3T2",
+    "evidence_document_id": "DOC-SA-105-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00039",
+    "source_node_id": "SUP-T2-105",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T1-105",
+    "evidence_document_id": "DOC-SA-105-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00040",
+    "source_node_id": "SUP-T2-105",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-105-T2T1",
+    "evidence_document_id": "DOC-SA-105-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00041",
+    "source_node_id": "SUP-T1-105",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-MFG-001",
+    "evidence_document_id": "DOC-SA-105-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00042",
+    "source_node_id": "SUP-T1-105",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-105-T1MFG",
+    "evidence_document_id": "DOC-SA-105-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00043",
+    "source_node_id": "SUP-T3-101",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T2-101",
+    "evidence_document_id": "DOC-SA-C09-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00044",
+    "source_node_id": "SUP-T3-101",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-C09-T3T2",
+    "evidence_document_id": "DOC-SA-C09-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00045",
+    "source_node_id": "SUP-T2-101",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T1-101",
+    "evidence_document_id": "DOC-SA-C09-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00046",
+    "source_node_id": "SUP-T2-101",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-C09-T2T1",
+    "evidence_document_id": "DOC-SA-C09-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00047",
+    "source_node_id": "SUP-T1-101",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-MFG-001",
+    "evidence_document_id": "DOC-SA-C09-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00048",
+    "source_node_id": "SUP-T1-101",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-C09-T1MFG",
+    "evidence_document_id": "DOC-SA-C09-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00049",
+    "source_node_id": "SUP-T3-102",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T2-102",
+    "evidence_document_id": "DOC-SA-C10-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00050",
+    "source_node_id": "SUP-T3-102",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-C10-T3T2",
+    "evidence_document_id": "DOC-SA-C10-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00051",
+    "source_node_id": "SUP-T2-102",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T1-102",
+    "evidence_document_id": "DOC-SA-C10-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00052",
+    "source_node_id": "SUP-T2-102",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-C10-T2T1",
+    "evidence_document_id": "DOC-SA-C10-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00053",
+    "source_node_id": "SUP-T1-102",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-MFG-001",
+    "evidence_document_id": "DOC-SA-C10-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00054",
+    "source_node_id": "SUP-T1-102",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-C10-T1MFG",
+    "evidence_document_id": "DOC-SA-C10-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00055",
+    "source_node_id": "SUP-T2-103",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T1-103",
+    "evidence_document_id": "DOC-SA-C11-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00056",
+    "source_node_id": "SUP-T2-103",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-C11-T2T1",
+    "evidence_document_id": "DOC-SA-C11-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00057",
+    "source_node_id": "SUP-T1-103",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-MFG-001",
+    "evidence_document_id": "DOC-SA-C11-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00058",
+    "source_node_id": "SUP-T1-103",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-C11-T1MFG",
+    "evidence_document_id": "DOC-SA-C11-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00059",
+    "source_node_id": "SUP-T3-104",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T2-104",
+    "evidence_document_id": "DOC-SA-C12-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00060",
+    "source_node_id": "SUP-T3-104",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-C12-T3T2",
+    "evidence_document_id": "DOC-SA-C12-T3T2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00061",
+    "source_node_id": "SUP-T2-104",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-T1-104",
+    "evidence_document_id": "DOC-SA-C12-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00062",
+    "source_node_id": "SUP-T2-104",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-C12-T2T1",
+    "evidence_document_id": "DOC-SA-C12-T2T1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00063",
+    "source_node_id": "SUP-T1-104",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "SUP-MFG-001",
+    "evidence_document_id": "DOC-SA-C12-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00064",
+    "source_node_id": "SUP-T1-104",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-SA-C12-T1MFG",
+    "evidence_document_id": "DOC-SA-C12-T1MFG",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00065",
+    "source_node_id": "SUP-T1-001",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-001",
+    "evidence_document_id": "DOC-DN-SHP-C01",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00066",
+    "source_node_id": "SUP-T1-002",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-002",
+    "evidence_document_id": "DOC-DN-SHP-C02",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00067",
+    "source_node_id": "SUP-T1-003",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-003",
+    "evidence_document_id": "DOC-DN-SHP-C03",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00068",
+    "source_node_id": "SUP-T1-004",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-004",
+    "evidence_document_id": "DOC-DN-SHP-C04",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00069",
+    "source_node_id": "SUP-T1-005",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-005",
+    "evidence_document_id": "DOC-DN-SHP-C05",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00070",
+    "source_node_id": "SUP-T1-006",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-006",
+    "evidence_document_id": "DOC-DN-SHP-C06",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00071",
+    "source_node_id": "SUP-T1-105",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-008",
+    "evidence_document_id": "DOC-DN-SHP-C14",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00072",
+    "source_node_id": "SUP-T3-101",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-005",
+    "evidence_document_id": "DOC-DN-SHP-C09-H1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00073",
+    "source_node_id": "SUP-T2-101",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-005",
+    "evidence_document_id": "DOC-DN-SHP-C09-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00074",
+    "source_node_id": "SUP-T1-101",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-005",
+    "evidence_document_id": "DOC-DN-SHP-C09-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00075",
+    "source_node_id": "SUP-T3-102",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-001",
+    "evidence_document_id": "DOC-DN-SHP-C10-H1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00076",
+    "source_node_id": "SUP-T2-102",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-001",
+    "evidence_document_id": "DOC-DN-SHP-C10-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00077",
+    "source_node_id": "SUP-T1-102",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-001",
+    "evidence_document_id": "DOC-DN-SHP-C10-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00078",
+    "source_node_id": "SUP-T2-103",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-004",
+    "evidence_document_id": "DOC-DN-SHP-C11-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00079",
+    "source_node_id": "SUP-T1-103",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-004",
+    "evidence_document_id": "DOC-DN-SHP-C11-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00080",
+    "source_node_id": "SUP-T3-104",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-002",
+    "evidence_document_id": "DOC-DN-SHP-C12-H1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00081",
+    "source_node_id": "SUP-T2-104",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-002",
+    "evidence_document_id": "DOC-DN-SHP-C12-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00082",
+    "source_node_id": "SUP-T1-104",
+    "relationship_type": "SUPPLIES",
+    "target_node_id": "MAT-007",
+    "evidence_document_id": "DOC-DN-SHP-C12-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00083",
+    "source_node_id": "MAT-001",
+    "relationship_type": "HAS_BATCH",
+    "target_node_id": "BATCH-301",
+    "evidence_document_id": "DOC-C01-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00084",
+    "source_node_id": "MAT-002",
+    "relationship_type": "HAS_BATCH",
+    "target_node_id": "BATCH-302",
+    "evidence_document_id": "DOC-C02-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00085",
+    "source_node_id": "MAT-003",
+    "relationship_type": "HAS_BATCH",
+    "target_node_id": "BATCH-303",
+    "evidence_document_id": "DOC-C03-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00086",
+    "source_node_id": "MAT-004",
+    "relationship_type": "HAS_BATCH",
+    "target_node_id": "BATCH-304",
+    "evidence_document_id": "DOC-C04-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00087",
+    "source_node_id": "MAT-005",
+    "relationship_type": "HAS_BATCH",
+    "target_node_id": "BATCH-305",
+    "evidence_document_id": "DOC-C05-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00088",
+    "source_node_id": "MAT-006",
+    "relationship_type": "HAS_BATCH",
+    "target_node_id": "BATCH-306",
+    "evidence_document_id": "DOC-C06-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00089",
+    "source_node_id": "MAT-001",
+    "relationship_type": "HAS_BATCH",
+    "target_node_id": "BATCH-307",
+    "evidence_document_id": "DOC-C07-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00090",
+    "source_node_id": "MAT-002",
+    "relationship_type": "HAS_BATCH",
+    "target_node_id": "BATCH-308",
+    "evidence_document_id": "DOC-C08-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00091",
+    "source_node_id": "MAT-008",
+    "relationship_type": "HAS_BATCH",
+    "target_node_id": "BATCH-701",
+    "evidence_document_id": "DOC-C14-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00092",
+    "source_node_id": "MAT-005",
+    "relationship_type": "HAS_BATCH",
+    "target_node_id": "BATCH-401",
+    "evidence_document_id": "DOC-C09-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00093",
+    "source_node_id": "MAT-001",
+    "relationship_type": "HAS_BATCH",
+    "target_node_id": "BATCH-101",
+    "evidence_document_id": "DOC-C10-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00094",
+    "source_node_id": "MAT-001",
+    "relationship_type": "HAS_BATCH",
+    "target_node_id": "BATCH-205",
+    "evidence_document_id": "DOC-C10-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00095",
+    "source_node_id": "MAT-004",
+    "relationship_type": "HAS_BATCH",
+    "target_node_id": "BATCH-501",
+    "evidence_document_id": "DOC-C11-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00096",
+    "source_node_id": "MAT-002",
+    "relationship_type": "HAS_BATCH",
+    "target_node_id": "BATCH-601",
+    "evidence_document_id": "DOC-C12-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00097",
+    "source_node_id": "SHP-C01",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-301",
+    "evidence_document_id": "DOC-DN-SHP-C01",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00098",
+    "source_node_id": "SHP-C02",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-302",
+    "evidence_document_id": "DOC-DN-SHP-C02",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00099",
+    "source_node_id": "SHP-C03",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-303",
+    "evidence_document_id": "DOC-DN-SHP-C03",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00100",
+    "source_node_id": "SHP-C04",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-304",
+    "evidence_document_id": "DOC-DN-SHP-C04",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00101",
+    "source_node_id": "SHP-C05",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-305",
+    "evidence_document_id": "DOC-DN-SHP-C05",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00102",
+    "source_node_id": "SHP-C06",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-306",
+    "evidence_document_id": "DOC-DN-SHP-C06",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00103",
+    "source_node_id": "SHP-C07",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-307",
+    "evidence_document_id": "DOC-DN-SHP-C07",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00104",
+    "source_node_id": "SHP-C08",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-308",
+    "evidence_document_id": "DOC-DN-SHP-C08",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00105",
+    "source_node_id": "SHP-C14",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-701",
+    "evidence_document_id": "DOC-DN-SHP-C14",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00106",
+    "source_node_id": "SHP-C09-H1",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-401",
+    "evidence_document_id": "DOC-DN-SHP-C09-H1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00107",
+    "source_node_id": "SHP-C09-H2",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-401",
+    "evidence_document_id": "DOC-DN-SHP-C09-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00108",
+    "source_node_id": "SHP-C09-H3",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-401",
+    "evidence_document_id": "DOC-DN-SHP-C09-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00109",
+    "source_node_id": "SHP-C10-H1",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-101",
+    "evidence_document_id": "DOC-DN-SHP-C10-H1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00110",
+    "source_node_id": "SHP-C10-H2",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-101",
+    "evidence_document_id": "DOC-DN-SHP-C10-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00111",
+    "source_node_id": "SHP-C10-H3",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-205",
+    "evidence_document_id": "DOC-DN-SHP-C10-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00112",
+    "source_node_id": "SHP-C11-H2",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-501",
+    "evidence_document_id": "DOC-DN-SHP-C11-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00113",
+    "source_node_id": "SHP-C11-H3",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-501",
+    "evidence_document_id": "DOC-DN-SHP-C11-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00114",
+    "source_node_id": "SHP-C12-H1",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-601",
+    "evidence_document_id": "DOC-DN-SHP-C12-H1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00115",
+    "source_node_id": "SHP-C12-H2",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-601",
+    "evidence_document_id": "DOC-DN-SHP-C12-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00116",
+    "source_node_id": "SHP-C12-H3",
+    "relationship_type": "CONTAINS",
+    "target_node_id": "BATCH-601",
+    "evidence_document_id": "DOC-DN-SHP-C12-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00117",
+    "source_node_id": "SHP-C01",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C01",
+    "evidence_document_id": "DOC-DN-SHP-C01",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00118",
+    "source_node_id": "SHP-C01",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C01-COA",
+    "evidence_document_id": "DOC-C01-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00119",
+    "source_node_id": "BATCH-301",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C01-COA",
+    "evidence_document_id": "DOC-C01-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00120",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C01-COA",
+    "evidence_document_id": "DOC-C01-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00121",
+    "source_node_id": "SHP-C01",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C01-COO",
+    "evidence_document_id": "DOC-C01-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00122",
+    "source_node_id": "BATCH-301",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C01-COO",
+    "evidence_document_id": "DOC-C01-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00123",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C01-COO",
+    "evidence_document_id": "DOC-C01-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00124",
+    "source_node_id": "SHP-C01",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C01-SDS",
+    "evidence_document_id": "DOC-C01-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00125",
+    "source_node_id": "MAT-001",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C01-SDS",
+    "evidence_document_id": "DOC-C01-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00126",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C01-SDS",
+    "evidence_document_id": "DOC-C01-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00127",
+    "source_node_id": "SHP-C02",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C02",
+    "evidence_document_id": "DOC-DN-SHP-C02",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00128",
+    "source_node_id": "SHP-C02",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C02-COA",
+    "evidence_document_id": "DOC-C02-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00129",
+    "source_node_id": "BATCH-302",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C02-COA",
+    "evidence_document_id": "DOC-C02-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00130",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C02-COA",
+    "evidence_document_id": "DOC-C02-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00131",
+    "source_node_id": "SHP-C02",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C02-COO",
+    "evidence_document_id": "DOC-C02-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00132",
+    "source_node_id": "BATCH-302",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C02-COO",
+    "evidence_document_id": "DOC-C02-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00133",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C02-COO",
+    "evidence_document_id": "DOC-C02-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00134",
+    "source_node_id": "SHP-C02",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C02-SDS",
+    "evidence_document_id": "DOC-C02-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00135",
+    "source_node_id": "MAT-002",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C02-SDS",
+    "evidence_document_id": "DOC-C02-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00136",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C02-SDS",
+    "evidence_document_id": "DOC-C02-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00137",
+    "source_node_id": "SHP-C03",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C03",
+    "evidence_document_id": "DOC-DN-SHP-C03",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00138",
+    "source_node_id": "SHP-C03",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C03-COA",
+    "evidence_document_id": "DOC-C03-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00139",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C03-COA",
+    "evidence_document_id": "DOC-C03-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00140",
+    "source_node_id": "SHP-C03",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C03-COO",
+    "evidence_document_id": "DOC-C03-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00141",
+    "source_node_id": "BATCH-303",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C03-COO",
+    "evidence_document_id": "DOC-C03-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00142",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C03-COO",
+    "evidence_document_id": "DOC-C03-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00143",
+    "source_node_id": "SHP-C03",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C03-SDS",
+    "evidence_document_id": "DOC-C03-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00144",
+    "source_node_id": "MAT-003",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C03-SDS",
+    "evidence_document_id": "DOC-C03-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00145",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C03-SDS",
+    "evidence_document_id": "DOC-C03-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00146",
+    "source_node_id": "SHP-C04",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C04",
+    "evidence_document_id": "DOC-DN-SHP-C04",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00147",
+    "source_node_id": "SHP-C04",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C04-COA",
+    "evidence_document_id": "DOC-C04-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00148",
+    "source_node_id": "BATCH-304",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C04-COA",
+    "evidence_document_id": "DOC-C04-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00149",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C04-COA",
+    "evidence_document_id": "DOC-C04-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00150",
+    "source_node_id": "SHP-C04",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C04-COO",
+    "evidence_document_id": "DOC-C04-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00151",
+    "source_node_id": "BATCH-304",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C04-COO",
+    "evidence_document_id": "DOC-C04-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00152",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C04-COO",
+    "evidence_document_id": "DOC-C04-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00153",
+    "source_node_id": "SHP-C04",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C04-SDS",
+    "evidence_document_id": "DOC-C04-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00154",
+    "source_node_id": "MAT-004",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C04-SDS",
+    "evidence_document_id": "DOC-C04-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00155",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C04-SDS",
+    "evidence_document_id": "DOC-C04-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00156",
+    "source_node_id": "SHP-C05",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C05",
+    "evidence_document_id": "DOC-DN-SHP-C05",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00157",
+    "source_node_id": "SHP-C05",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C05-COA",
+    "evidence_document_id": "DOC-C05-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00158",
+    "source_node_id": "BATCH-305",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C05-COA",
+    "evidence_document_id": "DOC-C05-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00159",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C05-COA",
+    "evidence_document_id": "DOC-C05-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00160",
+    "source_node_id": "SHP-C05",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C05-COO",
+    "evidence_document_id": "DOC-C05-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00161",
+    "source_node_id": "BATCH-305",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C05-COO",
+    "evidence_document_id": "DOC-C05-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00162",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C05-COO",
+    "evidence_document_id": "DOC-C05-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00163",
+    "source_node_id": "SHP-C05",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C05-SDS",
+    "evidence_document_id": "DOC-C05-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00164",
+    "source_node_id": "MAT-005",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C05-SDS",
+    "evidence_document_id": "DOC-C05-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00165",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C05-SDS",
+    "evidence_document_id": "DOC-C05-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00166",
+    "source_node_id": "SHP-C06",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C06",
+    "evidence_document_id": "DOC-DN-SHP-C06",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00167",
+    "source_node_id": "SHP-C06",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C06-COA",
+    "evidence_document_id": "DOC-C06-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00168",
+    "source_node_id": "BATCH-306",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C06-COA",
+    "evidence_document_id": "DOC-C06-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00169",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C06-COA",
+    "evidence_document_id": "DOC-C06-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00170",
+    "source_node_id": "SHP-C06",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C06-COO",
+    "evidence_document_id": "DOC-C06-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00171",
+    "source_node_id": "BATCH-306",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C06-COO",
+    "evidence_document_id": "DOC-C06-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00172",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C06-COO",
+    "evidence_document_id": "DOC-C06-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00173",
+    "source_node_id": "SHP-C06",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C06-SDS",
+    "evidence_document_id": "DOC-C06-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00174",
+    "source_node_id": "MAT-006",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C06-SDS",
+    "evidence_document_id": "DOC-C06-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00175",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C06-SDS",
+    "evidence_document_id": "DOC-C06-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00176",
+    "source_node_id": "SHP-C07",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C07",
+    "evidence_document_id": "DOC-DN-SHP-C07",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00177",
+    "source_node_id": "SHP-C07",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C07-COA",
+    "evidence_document_id": "DOC-C07-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00178",
+    "source_node_id": "BATCH-307",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C07-COA",
+    "evidence_document_id": "DOC-C07-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00179",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C07-COA",
+    "evidence_document_id": "DOC-C07-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00180",
+    "source_node_id": "SHP-C07",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C07-COO",
+    "evidence_document_id": "DOC-C07-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00181",
+    "source_node_id": "BATCH-307",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C07-COO",
+    "evidence_document_id": "DOC-C07-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00182",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C07-COO",
+    "evidence_document_id": "DOC-C07-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00183",
+    "source_node_id": "SHP-C07",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C07-SDS",
+    "evidence_document_id": "DOC-C07-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00184",
+    "source_node_id": "MAT-001",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C07-SDS",
+    "evidence_document_id": "DOC-C07-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00185",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C07-SDS",
+    "evidence_document_id": "DOC-C07-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00186",
+    "source_node_id": "SHP-C08",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C08",
+    "evidence_document_id": "DOC-DN-SHP-C08",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00187",
+    "source_node_id": "SHP-C08",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C08-COA",
+    "evidence_document_id": "DOC-C08-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00188",
+    "source_node_id": "BATCH-308",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C08-COA",
+    "evidence_document_id": "DOC-C08-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00189",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C08-COA",
+    "evidence_document_id": "DOC-C08-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00190",
+    "source_node_id": "SHP-C08",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C08-COO",
+    "evidence_document_id": "DOC-C08-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00191",
+    "source_node_id": "BATCH-308",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C08-COO",
+    "evidence_document_id": "DOC-C08-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00192",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C08-COO",
+    "evidence_document_id": "DOC-C08-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00193",
+    "source_node_id": "SHP-C08",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C08-SDS",
+    "evidence_document_id": "DOC-C08-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00194",
+    "source_node_id": "MAT-002",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C08-SDS",
+    "evidence_document_id": "DOC-C08-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00195",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C08-SDS",
+    "evidence_document_id": "DOC-C08-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00196",
+    "source_node_id": "SHP-C14",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C14",
+    "evidence_document_id": "DOC-DN-SHP-C14",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00197",
+    "source_node_id": "SHP-C14",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C14-COA",
+    "evidence_document_id": "DOC-C14-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00198",
+    "source_node_id": "BATCH-701",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C14-COA",
+    "evidence_document_id": "DOC-C14-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00199",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C14-COA",
+    "evidence_document_id": "DOC-C14-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00200",
+    "source_node_id": "SHP-C14",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C14-COO",
+    "evidence_document_id": "DOC-C14-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00201",
+    "source_node_id": "BATCH-701",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C14-COO",
+    "evidence_document_id": "DOC-C14-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00202",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C14-COO",
+    "evidence_document_id": "DOC-C14-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00203",
+    "source_node_id": "SHP-C14",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C14-SDS",
+    "evidence_document_id": "DOC-C14-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00204",
+    "source_node_id": "MAT-008",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C14-SDS",
+    "evidence_document_id": "DOC-C14-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00205",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C14-SDS",
+    "evidence_document_id": "DOC-C14-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00206",
+    "source_node_id": "SHP-C09-H1",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C09-H1",
+    "evidence_document_id": "DOC-DN-SHP-C09-H1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00207",
+    "source_node_id": "SHP-C09-H1",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H1-COA",
+    "evidence_document_id": "DOC-C09-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00208",
+    "source_node_id": "BATCH-401",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H1-COA",
+    "evidence_document_id": "DOC-C09-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00209",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C09-H1-COA",
+    "evidence_document_id": "DOC-C09-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00210",
+    "source_node_id": "SHP-C09-H1",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H1-COO",
+    "evidence_document_id": "DOC-C09-H1-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00211",
+    "source_node_id": "BATCH-401",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H1-COO",
+    "evidence_document_id": "DOC-C09-H1-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00212",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C09-H1-COO",
+    "evidence_document_id": "DOC-C09-H1-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00213",
+    "source_node_id": "SHP-C09-H1",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H1-SDS",
+    "evidence_document_id": "DOC-C09-H1-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00214",
+    "source_node_id": "MAT-005",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H1-SDS",
+    "evidence_document_id": "DOC-C09-H1-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00215",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C09-H1-SDS",
+    "evidence_document_id": "DOC-C09-H1-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00216",
+    "source_node_id": "SHP-C09-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C09-H2",
+    "evidence_document_id": "DOC-DN-SHP-C09-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00217",
+    "source_node_id": "SHP-C09-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H2-COA",
+    "evidence_document_id": "DOC-C09-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00218",
+    "source_node_id": "BATCH-401",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H2-COA",
+    "evidence_document_id": "DOC-C09-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00219",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C09-H2-COA",
+    "evidence_document_id": "DOC-C09-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00220",
+    "source_node_id": "SHP-C09-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H2-COO",
+    "evidence_document_id": "DOC-C09-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00221",
+    "source_node_id": "BATCH-401",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H2-COO",
+    "evidence_document_id": "DOC-C09-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00222",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C09-H2-COO",
+    "evidence_document_id": "DOC-C09-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00223",
+    "source_node_id": "SHP-C09-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H2-SDS",
+    "evidence_document_id": "DOC-C09-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00224",
+    "source_node_id": "MAT-005",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H2-SDS",
+    "evidence_document_id": "DOC-C09-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00225",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C09-H2-SDS",
+    "evidence_document_id": "DOC-C09-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00226",
+    "source_node_id": "SHP-C09-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C09-H3",
+    "evidence_document_id": "DOC-DN-SHP-C09-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00227",
+    "source_node_id": "SHP-C09-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H3-COA",
+    "evidence_document_id": "DOC-C09-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00228",
+    "source_node_id": "BATCH-401",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H3-COA",
+    "evidence_document_id": "DOC-C09-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00229",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C09-H3-COA",
+    "evidence_document_id": "DOC-C09-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00230",
+    "source_node_id": "SHP-C09-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H3-COO",
+    "evidence_document_id": "DOC-C09-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00231",
+    "source_node_id": "BATCH-401",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H3-COO",
+    "evidence_document_id": "DOC-C09-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00232",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C09-H3-COO",
+    "evidence_document_id": "DOC-C09-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00233",
+    "source_node_id": "SHP-C09-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H3-SDS",
+    "evidence_document_id": "DOC-C09-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00234",
+    "source_node_id": "MAT-005",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C09-H3-SDS",
+    "evidence_document_id": "DOC-C09-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00235",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C09-H3-SDS",
+    "evidence_document_id": "DOC-C09-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00236",
+    "source_node_id": "SHP-C10-H1",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C10-H1",
+    "evidence_document_id": "DOC-DN-SHP-C10-H1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00237",
+    "source_node_id": "SHP-C10-H1",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H1-COA",
+    "evidence_document_id": "DOC-C10-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00238",
+    "source_node_id": "BATCH-101",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H1-COA",
+    "evidence_document_id": "DOC-C10-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00239",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C10-H1-COA",
+    "evidence_document_id": "DOC-C10-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00240",
+    "source_node_id": "SHP-C10-H1",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H1-COO",
+    "evidence_document_id": "DOC-C10-H1-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00241",
+    "source_node_id": "BATCH-101",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H1-COO",
+    "evidence_document_id": "DOC-C10-H1-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00242",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C10-H1-COO",
+    "evidence_document_id": "DOC-C10-H1-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00243",
+    "source_node_id": "SHP-C10-H1",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H1-SDS",
+    "evidence_document_id": "DOC-C10-H1-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00244",
+    "source_node_id": "MAT-001",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H1-SDS",
+    "evidence_document_id": "DOC-C10-H1-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00245",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C10-H1-SDS",
+    "evidence_document_id": "DOC-C10-H1-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00246",
+    "source_node_id": "SHP-C10-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C10-H2",
+    "evidence_document_id": "DOC-DN-SHP-C10-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00247",
+    "source_node_id": "SHP-C10-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H2-COA",
+    "evidence_document_id": "DOC-C10-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00248",
+    "source_node_id": "BATCH-101",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H2-COA",
+    "evidence_document_id": "DOC-C10-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00249",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C10-H2-COA",
+    "evidence_document_id": "DOC-C10-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00250",
+    "source_node_id": "SHP-C10-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H2-COO",
+    "evidence_document_id": "DOC-C10-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00251",
+    "source_node_id": "BATCH-101",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H2-COO",
+    "evidence_document_id": "DOC-C10-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00252",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C10-H2-COO",
+    "evidence_document_id": "DOC-C10-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00253",
+    "source_node_id": "SHP-C10-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H2-SDS",
+    "evidence_document_id": "DOC-C10-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00254",
+    "source_node_id": "MAT-001",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H2-SDS",
+    "evidence_document_id": "DOC-C10-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00255",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C10-H2-SDS",
+    "evidence_document_id": "DOC-C10-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00256",
+    "source_node_id": "SHP-C10-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C10-H3",
+    "evidence_document_id": "DOC-DN-SHP-C10-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00257",
+    "source_node_id": "SHP-C10-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H3-COA",
+    "evidence_document_id": "DOC-C10-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00258",
+    "source_node_id": "BATCH-205",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H3-COA",
+    "evidence_document_id": "DOC-C10-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00259",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C10-H3-COA",
+    "evidence_document_id": "DOC-C10-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00260",
+    "source_node_id": "SHP-C10-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H3-COO",
+    "evidence_document_id": "DOC-C10-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00261",
+    "source_node_id": "BATCH-205",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H3-COO",
+    "evidence_document_id": "DOC-C10-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00262",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C10-H3-COO",
+    "evidence_document_id": "DOC-C10-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00263",
+    "source_node_id": "SHP-C10-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H3-SDS",
+    "evidence_document_id": "DOC-C10-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00264",
+    "source_node_id": "MAT-001",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C10-H3-SDS",
+    "evidence_document_id": "DOC-C10-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00265",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C10-H3-SDS",
+    "evidence_document_id": "DOC-C10-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00266",
+    "source_node_id": "SHP-C11-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C11-H2",
+    "evidence_document_id": "DOC-DN-SHP-C11-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00267",
+    "source_node_id": "SHP-C11-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H2-COA",
+    "evidence_document_id": "DOC-C11-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00268",
+    "source_node_id": "BATCH-501",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H2-COA",
+    "evidence_document_id": "DOC-C11-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00269",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C11-H2-COA",
+    "evidence_document_id": "DOC-C11-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00270",
+    "source_node_id": "SHP-C11-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H2-COO",
+    "evidence_document_id": "DOC-C11-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00271",
+    "source_node_id": "BATCH-501",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H2-COO",
+    "evidence_document_id": "DOC-C11-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00272",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C11-H2-COO",
+    "evidence_document_id": "DOC-C11-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00273",
+    "source_node_id": "SHP-C11-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H2-SDS",
+    "evidence_document_id": "DOC-C11-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00274",
+    "source_node_id": "MAT-004",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H2-SDS",
+    "evidence_document_id": "DOC-C11-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00275",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C11-H2-SDS",
+    "evidence_document_id": "DOC-C11-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00276",
+    "source_node_id": "SHP-C11-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C11-H3",
+    "evidence_document_id": "DOC-DN-SHP-C11-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00277",
+    "source_node_id": "SHP-C11-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H3-COA",
+    "evidence_document_id": "DOC-C11-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00278",
+    "source_node_id": "BATCH-501",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H3-COA",
+    "evidence_document_id": "DOC-C11-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00279",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C11-H3-COA",
+    "evidence_document_id": "DOC-C11-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00280",
+    "source_node_id": "SHP-C11-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H3-COO",
+    "evidence_document_id": "DOC-C11-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00281",
+    "source_node_id": "BATCH-501",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H3-COO",
+    "evidence_document_id": "DOC-C11-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00282",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C11-H3-COO",
+    "evidence_document_id": "DOC-C11-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00283",
+    "source_node_id": "SHP-C11-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H3-SDS",
+    "evidence_document_id": "DOC-C11-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00284",
+    "source_node_id": "MAT-004",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H3-SDS",
+    "evidence_document_id": "DOC-C11-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00285",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C11-H3-SDS",
+    "evidence_document_id": "DOC-C11-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00286",
+    "source_node_id": "SHP-C12-H1",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C12-H1",
+    "evidence_document_id": "DOC-DN-SHP-C12-H1",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00287",
+    "source_node_id": "SHP-C12-H1",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H1-COA",
+    "evidence_document_id": "DOC-C12-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00288",
+    "source_node_id": "BATCH-601",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H1-COA",
+    "evidence_document_id": "DOC-C12-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00289",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C12-H1-COA",
+    "evidence_document_id": "DOC-C12-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00290",
+    "source_node_id": "SHP-C12-H1",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H1-COO",
+    "evidence_document_id": "DOC-C12-H1-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00291",
+    "source_node_id": "BATCH-601",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H1-COO",
+    "evidence_document_id": "DOC-C12-H1-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00292",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C12-H1-COO",
+    "evidence_document_id": "DOC-C12-H1-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00293",
+    "source_node_id": "SHP-C12-H1",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H1-SDS",
+    "evidence_document_id": "DOC-C12-H1-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00294",
+    "source_node_id": "MAT-002",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H1-SDS",
+    "evidence_document_id": "DOC-C12-H1-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00295",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C12-H1-SDS",
+    "evidence_document_id": "DOC-C12-H1-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00296",
+    "source_node_id": "SHP-C12-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C12-H2",
+    "evidence_document_id": "DOC-DN-SHP-C12-H2",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00297",
+    "source_node_id": "SHP-C12-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H2-COA",
+    "evidence_document_id": "DOC-C12-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00298",
+    "source_node_id": "BATCH-601",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H2-COA",
+    "evidence_document_id": "DOC-C12-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00299",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C12-H2-COA",
+    "evidence_document_id": "DOC-C12-H2-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00300",
+    "source_node_id": "SHP-C12-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H2-COO",
+    "evidence_document_id": "DOC-C12-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00301",
+    "source_node_id": "BATCH-601",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H2-COO",
+    "evidence_document_id": "DOC-C12-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00302",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C12-H2-COO",
+    "evidence_document_id": "DOC-C12-H2-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00303",
+    "source_node_id": "SHP-C12-H2",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H2-SDS",
+    "evidence_document_id": "DOC-C12-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00304",
+    "source_node_id": "MAT-002",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H2-SDS",
+    "evidence_document_id": "DOC-C12-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00305",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C12-H2-SDS",
+    "evidence_document_id": "DOC-C12-H2-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00306",
+    "source_node_id": "SHP-C12-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-DN-SHP-C12-H3",
+    "evidence_document_id": "DOC-DN-SHP-C12-H3",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00307",
+    "source_node_id": "SHP-C12-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H3-COA",
+    "evidence_document_id": "DOC-C12-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00308",
+    "source_node_id": "BATCH-601",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H3-COA",
+    "evidence_document_id": "DOC-C12-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00309",
+    "source_node_id": "REG-FDA-Q7",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C12-H3-COA",
+    "evidence_document_id": "DOC-C12-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00310",
+    "source_node_id": "SHP-C12-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H3-COO",
+    "evidence_document_id": "DOC-C12-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00311",
+    "source_node_id": "BATCH-601",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H3-COO",
+    "evidence_document_id": "DOC-C12-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00312",
+    "source_node_id": "REG-SYN-COO-001",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C12-H3-COO",
+    "evidence_document_id": "DOC-C12-H3-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00313",
+    "source_node_id": "SHP-C12-H3",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H3-SDS",
+    "evidence_document_id": "DOC-C12-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00314",
+    "source_node_id": "MAT-007",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C12-H3-SDS",
+    "evidence_document_id": "DOC-C12-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00315",
+    "source_node_id": "REG-SYN-SDS-16",
+    "relationship_type": "GOVERNS",
+    "target_node_id": "DOC-C12-H3-SDS",
+    "evidence_document_id": "DOC-C12-H3-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00316",
+    "source_node_id": "SUP-T3-103",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H1-COA",
+    "evidence_document_id": "DOC-C11-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00317",
+    "source_node_id": "BATCH-501",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H1-COA",
+    "evidence_document_id": "DOC-C11-H1-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00318",
+    "source_node_id": "SUP-T3-103",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H1-COO",
+    "evidence_document_id": "DOC-C11-H1-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00319",
+    "source_node_id": "BATCH-501",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H1-COO",
+    "evidence_document_id": "DOC-C11-H1-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00320",
+    "source_node_id": "SUP-T3-103",
+    "relationship_type": "HAS_DOCUMENT",
+    "target_node_id": "DOC-C11-H1-SDS",
+    "evidence_document_id": "DOC-C11-H1-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00321",
+    "source_node_id": "SHP-C02",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C02-001",
+    "evidence_document_id": "DOC-C02-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00322",
+    "source_node_id": "DOC-C02-COA",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C02-001",
+    "evidence_document_id": "DOC-C02-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00323",
+    "source_node_id": "BATCH-302",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C02-001",
+    "evidence_document_id": "DOC-C02-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00324",
+    "source_node_id": "SHP-C03",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C03-001",
+    "evidence_document_id": "DOC-C03-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00325",
+    "source_node_id": "DOC-C03-COA",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C03-001",
+    "evidence_document_id": "DOC-C03-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00326",
+    "source_node_id": "SHP-C04",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C04-001",
+    "evidence_document_id": "DOC-C04-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00327",
+    "source_node_id": "DOC-C04-COA",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C04-001",
+    "evidence_document_id": "DOC-C04-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00328",
+    "source_node_id": "BATCH-304",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C04-001",
+    "evidence_document_id": "DOC-C04-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00329",
+    "source_node_id": "SHP-C06",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C06-001",
+    "evidence_document_id": "DOC-C06-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00330",
+    "source_node_id": "DOC-C06-COO",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C06-001",
+    "evidence_document_id": "DOC-C06-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00331",
+    "source_node_id": "BATCH-306",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C06-001",
+    "evidence_document_id": "DOC-C06-COO",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00332",
+    "source_node_id": "SHP-C08",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C08-001",
+    "evidence_document_id": "DOC-C08-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00333",
+    "source_node_id": "DOC-C08-SDS",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C08-001",
+    "evidence_document_id": "DOC-C08-SDS",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00334",
+    "source_node_id": "SHP-C14",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C14-001",
+    "evidence_document_id": "DOC-C14-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00335",
+    "source_node_id": "DOC-C14-COA",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C14-001",
+    "evidence_document_id": "DOC-C14-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00336",
+    "source_node_id": "SHP-C10-H3",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C10-001",
+    "evidence_document_id": "DOC-C10-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00337",
+    "source_node_id": "DOC-C10-H3-COA",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C10-001",
+    "evidence_document_id": "DOC-C10-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00338",
+    "source_node_id": "BATCH-101",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C10-001",
+    "evidence_document_id": "DOC-C10-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00339",
+    "source_node_id": "BATCH-205",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C10-001",
+    "evidence_document_id": "DOC-C10-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00340",
+    "source_node_id": "SHP-C10-H3",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C10-002",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00341",
+    "source_node_id": "BATCH-101",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C10-002",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00342",
+    "source_node_id": "BATCH-205",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C10-002",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00343",
+    "source_node_id": "SHP-C11-H3",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C11-001",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00344",
+    "source_node_id": "SHP-C12-H3",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C12-001",
+    "evidence_document_id": "DOC-C12-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00345",
+    "source_node_id": "DOC-C12-H3-COA",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C12-001",
+    "evidence_document_id": "DOC-C12-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00346",
+    "source_node_id": "BATCH-601",
+    "relationship_type": "HAS_FINDING",
+    "target_node_id": "FND-C12-001",
+    "evidence_document_id": "DOC-C12-H3-COA",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00347",
+    "source_node_id": "SHP-C01",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C01",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00348",
+    "source_node_id": "SHP-C02",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C02",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00349",
+    "source_node_id": "FND-C02-001",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C02",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00350",
+    "source_node_id": "SHP-C03",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C03",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00351",
+    "source_node_id": "FND-C03-001",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C03",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00352",
+    "source_node_id": "SHP-C04",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C04",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00353",
+    "source_node_id": "FND-C04-001",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C04",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00354",
+    "source_node_id": "SHP-C05",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C05",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00355",
+    "source_node_id": "SHP-C06",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C06",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00356",
+    "source_node_id": "FND-C06-001",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C06",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00357",
+    "source_node_id": "SHP-C07",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C07",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00358",
+    "source_node_id": "SHP-C08",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C08",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00359",
+    "source_node_id": "FND-C08-001",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C08",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00360",
+    "source_node_id": "SHP-C14",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C14",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00361",
+    "source_node_id": "FND-C14-001",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C14",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00362",
+    "source_node_id": "SHP-C09-H3",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C09",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00363",
+    "source_node_id": "SHP-C10-H3",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C10",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00364",
+    "source_node_id": "FND-C10-001",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C10",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00365",
+    "source_node_id": "FND-C10-002",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C10",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00366",
+    "source_node_id": "SHP-C11-H3",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C11",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00367",
+    "source_node_id": "FND-C11-001",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C11",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00368",
+    "source_node_id": "SHP-C12-H3",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C12",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "edge_id": "EDG-00369",
+    "source_node_id": "FND-C12-001",
+    "relationship_type": "RESULTED_IN",
+    "target_node_id": "DEC-C12",
+    "evidence_document_id": "",
+    "verification_status": "VERIFIED"
+  }
+]

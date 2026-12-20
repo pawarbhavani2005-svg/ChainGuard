@@ -1,0 +1,26 @@
+{
+  "document_type": "CoO",
+  "document_id": "DOC-C10-H3-COO",
+  "supplier_id": "SUP-T1-102",
+  "material_id": "MAT-001",
+  "batch_id": "BATCH-205",
+  "certificate_number": "COO/-T1-102/2026/0015",
+  "country_of_origin": "India",
+  "exporter_name": "Pinnacle API Partners India Pvt Ltd",
+  "producer_name": "Pinnacle API Partners India Pvt Ltd",
+  "issue_date": "2026-09-12",
+  "origin_evidence": [
+    {
+      "evidence_type": "PRODUCER_DECLARATION",
+      "reference": "PD-DOC-C10-H3-COO"
+    },
+    {
+      "evidence_type": "MANUFACTURING_RECORD_REFERENCE",
+      "reference": "MR-BATCH-205"
+    }
+  ],
+  "origin_explanation": "",
+  "remarks": "Paracetamol produced by Pinnacle API Partners India Pvt Ltd in India; exported by Pinnacle API Partners India Pvt Ltd on 12 September 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C10-H3-COO",
+  "verification_status": "VERIFIED"
+}

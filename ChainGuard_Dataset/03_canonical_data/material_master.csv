@@ -1,0 +1,9 @@
+﻿material_id,material_name,material_type,cas_number,unii,grade,manufacturer_id,pharmacopoeia_reference,source_url,source_record_id,verification_status
+MAT-001,Paracetamol,API,103-90-2,,PHARMA_GRADE_DEMO,SUP-T3-001,SYNTHETIC-DEMO-SPEC DEMO-2026.1,synthetic://chainguard-demo/material_master,SYN-MAT-0001,VERIFIED
+MAT-002,Lactose Monohydrate,EXCIPIENT,64044-51-5,,PHARMA_GRADE_DEMO,SUP-T3-002,SYNTHETIC-DEMO-SPEC DEMO-2026.1,synthetic://chainguard-demo/material_master,SYN-MAT-0002,VERIFIED
+MAT-003,Microcrystalline Cellulose,EXCIPIENT,9004-34-6,,PHARMA_GRADE_DEMO,SUP-T3-003,SYNTHETIC-DEMO-SPEC DEMO-2026.1,synthetic://chainguard-demo/material_master,SYN-MAT-0003,VERIFIED
+MAT-004,Magnesium Stearate,EXCIPIENT,557-04-0,,PHARMA_GRADE_DEMO,SUP-T3-004,SYNTHETIC-DEMO-SPEC DEMO-2026.1,synthetic://chainguard-demo/material_master,SYN-MAT-0004,VERIFIED
+MAT-005,Povidone K30,EXCIPIENT,9003-39-8,,PHARMA_GRADE_DEMO,SUP-T3-005,SYNTHETIC-DEMO-SPEC DEMO-2026.1,synthetic://chainguard-demo/material_master,SYN-MAT-0005,VERIFIED
+MAT-006,Maize Starch,EXCIPIENT,9005-25-8,,PHARMA_GRADE_DEMO,SUP-T3-006,SYNTHETIC-DEMO-SPEC DEMO-2026.1,synthetic://chainguard-demo/material_master,SYN-MAT-0006,VERIFIED
+MAT-007,Lactose Anhydrous,EXCIPIENT,63-42-3,,PHARMA_GRADE_DEMO,SUP-T1-104,SYNTHETIC-DEMO-SPEC DEMO-2026.1,synthetic://chainguard-demo/material_master,SYN-MAT-0007,VERIFIED
+MAT-008,Hypromellose,EXCIPIENT,9004-65-3,,PHARMA_GRADE_DEMO,SUP-T3-105,SYNTHETIC-DEMO-SPEC DEMO-2026.1,synthetic://chainguard-demo/material_master,SYN-MAT-0008,VERIFIED

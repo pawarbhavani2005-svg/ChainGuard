@@ -1,0 +1,66 @@
+{
+  "document_type": "CoA",
+  "document_id": "DOC-C11-H3-COA",
+  "supplier_id": "SUP-T1-103",
+  "material_id": "MAT-004",
+  "batch_id": "BATCH-501",
+  "certificate_number": "COA/-T1-103/2026/0018",
+  "issue_date": "2026-08-10",
+  "manufacturing_date": "2026-08-03",
+  "expiry_date": "2028-08-02",
+  "tests": [
+    {
+      "test_name": "Loss on drying",
+      "method": "Gravimetric",
+      "specification": "NMT 6.0 %",
+      "acceptance_min": null,
+      "acceptance_max": 6.0,
+      "unit": "%",
+      "result_value": 3.38,
+      "result_text": "3.38 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Magnesium content",
+      "method": "Complexometric titration",
+      "specification": "4.0 - 5.0 %",
+      "acceptance_min": 4.0,
+      "acceptance_max": 5.0,
+      "unit": "%",
+      "result_value": 4.29,
+      "result_text": "4.29 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Heavy metals",
+      "method": "Colorimetric",
+      "specification": "NMT 20 ppm",
+      "acceptance_min": null,
+      "acceptance_max": 20,
+      "unit": "ppm",
+      "result_value": 10.2,
+      "result_text": "10.2 ppm",
+      "conforms": true
+    },
+    {
+      "test_name": "Identification",
+      "method": "IR spectroscopy",
+      "specification": "Conforms to reference spectrum",
+      "acceptance_min": null,
+      "acceptance_max": null,
+      "unit": "qualitative",
+      "result_value": null,
+      "result_text": "Conforms",
+      "conforms": true
+    }
+  ],
+  "reported_conclusion": "Complies",
+  "manufacturing_site": {
+    "name": "Oleo Nordic AB",
+    "country": "Sweden"
+  },
+  "released_by": "Daniel Whitaker",
+  "remarks": "Batch BATCH-501 of Magnesium Stearate was manufactured at Oleo Nordic AB (Sweden) on 03 August 2026 and released by QA on 10 August 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C11-H3-COA",
+  "verification_status": "VERIFIED"
+}

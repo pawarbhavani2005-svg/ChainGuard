@@ -1,0 +1,77 @@
+{
+  "document_type": "CoA",
+  "document_id": "DOC-C12-H1-COA",
+  "supplier_id": "SUP-T3-104",
+  "material_id": "MAT-002",
+  "batch_id": "BATCH-601",
+  "certificate_number": "COA/-T3-104/2026/0019",
+  "issue_date": "2026-08-13",
+  "manufacturing_date": "2026-08-06",
+  "expiry_date": "2028-08-05",
+  "tests": [
+    {
+      "test_name": "Water content",
+      "method": "Karl Fischer",
+      "specification": "4.5 - 5.5 %",
+      "acceptance_min": 4.5,
+      "acceptance_max": 5.5,
+      "unit": "%",
+      "result_value": 4.99,
+      "result_text": "4.99 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Sulfated ash",
+      "method": "Gravimetric",
+      "specification": "NMT 0.1 %",
+      "acceptance_min": null,
+      "acceptance_max": 0.1,
+      "unit": "%",
+      "result_value": 0.04,
+      "result_text": "0.04 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Heavy metals",
+      "method": "Colorimetric",
+      "specification": "NMT 5 ppm",
+      "acceptance_min": null,
+      "acceptance_max": 5,
+      "unit": "ppm",
+      "result_value": 2.97,
+      "result_text": "2.97 ppm",
+      "conforms": true
+    },
+    {
+      "test_name": "Total aerobic microbial count",
+      "method": "Plate count",
+      "specification": "NMT 100 cfu/g",
+      "acceptance_min": null,
+      "acceptance_max": 100,
+      "unit": "cfu/g",
+      "result_value": 20.73,
+      "result_text": "20.73 cfu/g",
+      "conforms": true
+    },
+    {
+      "test_name": "Identification",
+      "method": "IR spectroscopy",
+      "specification": "Conforms to reference spectrum",
+      "acceptance_min": null,
+      "acceptance_max": null,
+      "unit": "qualitative",
+      "result_value": null,
+      "result_text": "Conforms",
+      "conforms": true
+    }
+  ],
+  "reported_conclusion": "Complies",
+  "manufacturing_site": {
+    "name": "Cambrian Dairy Solids Ltd",
+    "country": "United Kingdom"
+  },
+  "released_by": "Sofia Marini",
+  "remarks": "Batch BATCH-601 of Lactose Monohydrate was manufactured at Cambrian Dairy Solids Ltd (United Kingdom) on 06 August 2026 and released by QA on 13 August 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C12-H1-COA",
+  "verification_status": "VERIFIED"
+}

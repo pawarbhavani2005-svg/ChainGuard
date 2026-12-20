@@ -1,0 +1,3 @@
+﻿plant_id,plant_name,port_id,port_name,country,source_url,verification_status
+PLT-HYD-01,Vantora Hyderabad Formulation Plant,PORT-INNSA,Nhava Sheva (JNPT),India,synthetic://chainguard-demo/plant_port_mapping,VERIFIED
+PLT-HYD-01,Vantora Hyderabad Formulation Plant,PORT-INMAA,Chennai,India,synthetic://chainguard-demo/plant_port_mapping,VERIFIED

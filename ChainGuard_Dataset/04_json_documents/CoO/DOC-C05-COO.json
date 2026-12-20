@@ -1,0 +1,26 @@
+{
+  "document_type": "CoO",
+  "document_id": "DOC-C05-COO",
+  "supplier_id": "SUP-T1-005",
+  "material_id": "MAT-005",
+  "batch_id": "BATCH-305",
+  "certificate_number": "COO/-T1-005/2026/0005",
+  "country_of_origin": "India",
+  "exporter_name": "Zenith Excipients India Pvt Ltd",
+  "producer_name": "Zenith Excipients India Pvt Ltd",
+  "issue_date": "2026-09-13",
+  "origin_evidence": [
+    {
+      "evidence_type": "PRODUCER_DECLARATION",
+      "reference": "PD-DOC-C05-COO"
+    },
+    {
+      "evidence_type": "MANUFACTURING_RECORD_REFERENCE",
+      "reference": "MR-BATCH-305"
+    }
+  ],
+  "origin_explanation": "",
+  "remarks": "Povidone K30 produced by Zenith Excipients India Pvt Ltd in India; exported by Zenith Excipients India Pvt Ltd on 13 September 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C05-COO",
+  "verification_status": "VERIFIED"
+}

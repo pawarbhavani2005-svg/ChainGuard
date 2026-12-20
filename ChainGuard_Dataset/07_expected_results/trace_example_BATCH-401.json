@@ -1,0 +1,64 @@
+{
+  "case": "C15",
+  "start_node": "BATCH-401",
+  "expected_status": "TRACEABILITY_VERIFIED",
+  "supplier_nodes": [
+    "SUP-MFG-001",
+    "SUP-T1-101",
+    "SUP-T2-101",
+    "SUP-T3-101"
+  ],
+  "material_node": "MAT-005",
+  "batch_node": "BATCH-401",
+  "shipments": [
+    "SHP-C09-H1",
+    "SHP-C09-H2",
+    "SHP-C09-H3"
+  ],
+  "documents": [
+    "DOC-C09-H1-COA",
+    "DOC-C09-H1-COO",
+    "DOC-C09-H1-SDS",
+    "DOC-C09-H2-COA",
+    "DOC-C09-H2-COO",
+    "DOC-C09-H2-SDS",
+    "DOC-C09-H3-COA",
+    "DOC-C09-H3-COO",
+    "DOC-C09-H3-SDS",
+    "DOC-DN-SHP-C09-H1",
+    "DOC-DN-SHP-C09-H2",
+    "DOC-DN-SHP-C09-H3"
+  ],
+  "findings": [],
+  "decision": "DEC-C09",
+  "decision_status": "COMPLIANT",
+  "audit_event_ids": [
+    "AUD-000076",
+    "AUD-000077",
+    "AUD-000078",
+    "AUD-000079",
+    "AUD-000080",
+    "AUD-000081",
+    "AUD-000082",
+    "AUD-000083",
+    "AUD-000084",
+    "AUD-000085",
+    "AUD-000086",
+    "AUD-000087",
+    "AUD-000088",
+    "AUD-000089",
+    "AUD-000090",
+    "AUD-000091",
+    "AUD-000092",
+    "AUD-000093"
+  ],
+  "audit_hash_chain_valid": true,
+  "checks": [
+    "supplier nodes created (4)",
+    "material linked to suppliers (SUPPLIES)",
+    "batch linked to material (HAS_BATCH)",
+    "documents linked to shipments/batches (HAS_DOCUMENT)",
+    "decision stored (RESULTED_IN)",
+    "audit events recorded with valid hash chain"
+  ]
+}

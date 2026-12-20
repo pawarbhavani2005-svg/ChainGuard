@@ -1,0 +1,15 @@
+﻿batch_id,material_id,manufacturer_supplier_id,manufacturing_date,expiry_date,quantity,unit,country_of_origin,source_document_id,source_url,verification_status
+BATCH-301,MAT-001,SUP-T1-001,2026-09-02,2028-09-01,500,kg,India,DOC-C01-COA,synthetic://chainguard-demo/batch_master,VERIFIED
+BATCH-302,MAT-002,SUP-T1-002,2024-10-01,2026-09-30,500,kg,Ireland,DOC-C02-COA,synthetic://chainguard-demo/batch_master,VERIFIED
+BATCH-303,MAT-003,SUP-T1-003,2026-09-04,2028-09-03,500,kg,Switzerland,DOC-C03-COA,synthetic://chainguard-demo/batch_master,VERIFIED
+BATCH-304,MAT-004,SUP-T1-004,2026-09-05,2028-09-04,500,kg,Germany,DOC-C04-COA,synthetic://chainguard-demo/batch_master,VERIFIED
+BATCH-305,MAT-005,SUP-T1-005,2026-09-06,2028-09-05,500,kg,India,DOC-C05-COA,synthetic://chainguard-demo/batch_master,VERIFIED
+BATCH-306,MAT-006,SUP-T1-006,2026-09-07,2028-09-06,500,kg,USA,DOC-C06-COA,synthetic://chainguard-demo/batch_master,VERIFIED
+BATCH-307,MAT-001,SUP-T1-001,2026-09-08,2028-09-07,500,kg,India,DOC-C07-COA,synthetic://chainguard-demo/batch_master,VERIFIED
+BATCH-308,MAT-002,SUP-T1-002,2026-09-09,2028-09-08,500,kg,Ireland,DOC-C08-COA,synthetic://chainguard-demo/batch_master,VERIFIED
+BATCH-701,MAT-008,SUP-T1-105,2026-09-15,2028-09-14,500,kg,India,DOC-C14-COA,synthetic://chainguard-demo/batch_master,VERIFIED
+BATCH-401,MAT-005,SUP-T3-101,2026-07-28,2028-07-27,1000,kg,China,DOC-C09-H1-COA,synthetic://chainguard-demo/batch_master,VERIFIED
+BATCH-101,MAT-001,SUP-T3-102,2026-07-31,2028-07-27,1000,kg,China,DOC-C10-H1-COA,synthetic://chainguard-demo/batch_master,VERIFIED
+BATCH-205,MAT-001,SUP-T1-102,2026-09-04,2028-09-03,1000,kg,India,DOC-C10-H3-COA,synthetic://chainguard-demo/batch_master,VERIFIED
+BATCH-501,MAT-004,SUP-T3-103,2026-08-03,2028-08-02,1000,kg,Sweden,DOC-C11-H1-COA,synthetic://chainguard-demo/batch_master,VERIFIED
+BATCH-601,MAT-002,SUP-T3-104,2026-08-06,2028-08-05,1000,kg,United Kingdom,DOC-C12-H1-COA,synthetic://chainguard-demo/batch_master,VERIFIED

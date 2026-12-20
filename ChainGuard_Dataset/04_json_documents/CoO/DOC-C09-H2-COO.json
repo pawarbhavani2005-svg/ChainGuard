@@ -1,0 +1,26 @@
+{
+  "document_type": "CoO",
+  "document_id": "DOC-C09-H2-COO",
+  "supplier_id": "SUP-T2-101",
+  "material_id": "MAT-005",
+  "batch_id": "BATCH-401",
+  "certificate_number": "COO/-T2-101/2026/0011",
+  "country_of_origin": "China",
+  "exporter_name": "Deccan Polymer Intermediates Pvt Ltd",
+  "producer_name": "Anhui Vinylpyrrolidone Works Co Ltd",
+  "issue_date": "2026-08-05",
+  "origin_evidence": [
+    {
+      "evidence_type": "PRODUCER_DECLARATION",
+      "reference": "PD-DOC-C09-H2-COO"
+    },
+    {
+      "evidence_type": "MANUFACTURING_RECORD_REFERENCE",
+      "reference": "MR-BATCH-401"
+    }
+  ],
+  "origin_explanation": "",
+  "remarks": "Povidone K30 produced by Anhui Vinylpyrrolidone Works Co Ltd in China; exported by Deccan Polymer Intermediates Pvt Ltd on 05 August 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C09-H2-COO",
+  "verification_status": "VERIFIED"
+}

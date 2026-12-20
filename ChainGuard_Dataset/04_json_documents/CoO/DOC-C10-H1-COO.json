@@ -1,0 +1,26 @@
+{
+  "document_type": "CoO",
+  "document_id": "DOC-C10-H1-COO",
+  "supplier_id": "SUP-T3-102",
+  "material_id": "MAT-001",
+  "batch_id": "BATCH-101",
+  "certificate_number": "COO/-T3-102/2026/0013",
+  "country_of_origin": "China",
+  "exporter_name": "Jiangsu Phenol Chemicals Co Ltd",
+  "producer_name": "Jiangsu Phenol Chemicals Co Ltd",
+  "issue_date": "2026-08-08",
+  "origin_evidence": [
+    {
+      "evidence_type": "PRODUCER_DECLARATION",
+      "reference": "PD-DOC-C10-H1-COO"
+    },
+    {
+      "evidence_type": "MANUFACTURING_RECORD_REFERENCE",
+      "reference": "MR-BATCH-101"
+    }
+  ],
+  "origin_explanation": "",
+  "remarks": "Paracetamol produced by Jiangsu Phenol Chemicals Co Ltd in China; exported by Jiangsu Phenol Chemicals Co Ltd on 08 August 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C10-H1-COO",
+  "verification_status": "VERIFIED"
+}

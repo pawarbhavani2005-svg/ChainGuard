@@ -1,0 +1,26 @@
+{
+  "document_type": "CoO",
+  "document_id": "DOC-C01-COO",
+  "supplier_id": "SUP-T1-001",
+  "material_id": "MAT-001",
+  "batch_id": "BATCH-301",
+  "certificate_number": "COO/-T1-001/2026/0001",
+  "country_of_origin": "India",
+  "exporter_name": "Corvane Lifesciences Pvt Ltd",
+  "producer_name": "Corvane Lifesciences Pvt Ltd",
+  "issue_date": "2026-09-09",
+  "origin_evidence": [
+    {
+      "evidence_type": "PRODUCER_DECLARATION",
+      "reference": "PD-DOC-C01-COO"
+    },
+    {
+      "evidence_type": "MANUFACTURING_RECORD_REFERENCE",
+      "reference": "MR-BATCH-301"
+    }
+  ],
+  "origin_explanation": "",
+  "remarks": "Paracetamol produced by Corvane Lifesciences Pvt Ltd in India; exported by Corvane Lifesciences Pvt Ltd on 09 September 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C01-COO",
+  "verification_status": "VERIFIED"
+}

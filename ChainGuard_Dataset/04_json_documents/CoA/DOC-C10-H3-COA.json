@@ -1,0 +1,77 @@
+{
+  "document_type": "CoA",
+  "document_id": "DOC-C10-H3-COA",
+  "supplier_id": "SUP-T1-102",
+  "material_id": "MAT-001",
+  "batch_id": "BATCH-205",
+  "certificate_number": "COA/-T1-102/2026/0015",
+  "issue_date": "2026-09-11",
+  "manufacturing_date": "2026-09-04",
+  "expiry_date": "2028-09-03",
+  "tests": [
+    {
+      "test_name": "Assay",
+      "method": "HPLC",
+      "specification": "99.0 - 101.0 %",
+      "acceptance_min": 99.0,
+      "acceptance_max": 101.0,
+      "unit": "%",
+      "result_value": 99.61,
+      "result_text": "99.61 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Loss on drying",
+      "method": "Gravimetric",
+      "specification": "NMT 0.5 %",
+      "acceptance_min": null,
+      "acceptance_max": 0.5,
+      "unit": "%",
+      "result_value": 0.26,
+      "result_text": "0.26 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Sulfated ash",
+      "method": "Gravimetric",
+      "specification": "NMT 0.1 %",
+      "acceptance_min": null,
+      "acceptance_max": 0.1,
+      "unit": "%",
+      "result_value": 0.04,
+      "result_text": "0.04 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Heavy metals",
+      "method": "Colorimetric",
+      "specification": "NMT 20 ppm",
+      "acceptance_min": null,
+      "acceptance_max": 20,
+      "unit": "ppm",
+      "result_value": 9.59,
+      "result_text": "9.59 ppm",
+      "conforms": true
+    },
+    {
+      "test_name": "Identification",
+      "method": "IR spectroscopy",
+      "specification": "Conforms to reference spectrum",
+      "acceptance_min": null,
+      "acceptance_max": null,
+      "unit": "qualitative",
+      "result_value": null,
+      "result_text": "Conforms",
+      "conforms": true
+    }
+  ],
+  "reported_conclusion": "Complies",
+  "manufacturing_site": {
+    "name": "Pinnacle API Partners India Pvt Ltd",
+    "country": "India"
+  },
+  "released_by": "Dr. Meera Iyer",
+  "remarks": "Batch BATCH-205 of Paracetamol was manufactured at Pinnacle API Partners India Pvt Ltd (India) on 04 September 2026 and released by QA on 11 September 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C10-H3-COA",
+  "verification_status": "VERIFIED"
+}

@@ -1,0 +1,9 @@
+﻿node_id,cas_number,material_name,material_type
+MAT-001,103-90-2,Paracetamol,API
+MAT-002,64044-51-5,Lactose Monohydrate,EXCIPIENT
+MAT-003,9004-34-6,Microcrystalline Cellulose,EXCIPIENT
+MAT-004,557-04-0,Magnesium Stearate,EXCIPIENT
+MAT-005,9003-39-8,Povidone K30,EXCIPIENT
+MAT-006,9005-25-8,Maize Starch,EXCIPIENT
+MAT-007,63-42-3,Lactose Anhydrous,EXCIPIENT
+MAT-008,9004-65-3,Hypromellose,EXCIPIENT

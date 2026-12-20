@@ -1,0 +1,26 @@
+{
+  "document_type": "CoO",
+  "document_id": "DOC-C08-COO",
+  "supplier_id": "SUP-T1-002",
+  "material_id": "MAT-002",
+  "batch_id": "BATCH-308",
+  "certificate_number": "COO/-T1-002/2026/0008",
+  "country_of_origin": "Ireland",
+  "exporter_name": "Emerald Isle Excipients Ltd",
+  "producer_name": "Emerald Isle Excipients Ltd",
+  "issue_date": "2026-09-16",
+  "origin_evidence": [
+    {
+      "evidence_type": "PRODUCER_DECLARATION",
+      "reference": "PD-DOC-C08-COO"
+    },
+    {
+      "evidence_type": "MANUFACTURING_RECORD_REFERENCE",
+      "reference": "MR-BATCH-308"
+    }
+  ],
+  "origin_explanation": "",
+  "remarks": "Lactose Monohydrate produced by Emerald Isle Excipients Ltd in Ireland; exported by Emerald Isle Excipients Ltd on 16 September 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C08-COO",
+  "verification_status": "VERIFIED"
+}

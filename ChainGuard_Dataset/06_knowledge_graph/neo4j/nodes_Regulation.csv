@@ -1,0 +1,9 @@
+﻿node_id,issuing_authority,jurisdiction,title
+REG-FDA-Q7,FDA / ICH,US/International,Q7 Good Manufacturing Practice Guidance for Active Pharmaceutical Ingredients
+REG-ICH-Q10,ICH,International,ICH Q10 Pharmaceutical Quality System
+REG-ICH-Q9,ICH,International,ICH Q9 Quality Risk Management
+REG-SYN-SDS-16,INTERNAL_DEMO,INTERNAL,Synthetic demo rule: 16-section SDS structure (replace with UN GHS / OSHA HCS source)
+REG-SYN-COO-001,INTERNAL_DEMO,INTERNAL,Synthetic demo policy: certificate of origin consistency
+REG-SYN-COA-001,INTERNAL_DEMO,INTERNAL,Synthetic demo policy: CoA mandatory fields and validity
+REG-SYN-TIER-001,INTERNAL_DEMO,INTERNAL,Synthetic demo policy: tier-wise traceability and review handling
+REG-SYN-SPEC-DEMO,INTERNAL_DEMO,INTERNAL,Synthetic demo material specification set DEMO-2026.1

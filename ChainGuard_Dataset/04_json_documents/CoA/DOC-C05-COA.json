@@ -1,0 +1,66 @@
+{
+  "document_type": "CoA",
+  "document_id": "DOC-C05-COA",
+  "supplier_id": "SUP-T1-005",
+  "material_id": "MAT-005",
+  "batch_id": "BATCH-305",
+  "certificate_number": "COA/-T1-005/2026/0005",
+  "issue_date": "2026-09-13",
+  "manufacturing_date": "2026-09-06",
+  "expiry_date": "2028-09-05",
+  "tests": [
+    {
+      "test_name": "K-value",
+      "method": "Viscometry",
+      "specification": "27.0 - 32.0 K",
+      "acceptance_min": 27.0,
+      "acceptance_max": 32.0,
+      "unit": "K",
+      "result_value": 30.18,
+      "result_text": "30.18 K",
+      "conforms": true
+    },
+    {
+      "test_name": "Water content",
+      "method": "Karl Fischer",
+      "specification": "NMT 5.0 %",
+      "acceptance_min": null,
+      "acceptance_max": 5.0,
+      "unit": "%",
+      "result_value": 3.16,
+      "result_text": "3.16 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Peroxides",
+      "method": "Titration",
+      "specification": "NMT 400 ppm",
+      "acceptance_min": null,
+      "acceptance_max": 400,
+      "unit": "ppm",
+      "result_value": 138.89,
+      "result_text": "138.89 ppm",
+      "conforms": true
+    },
+    {
+      "test_name": "Identification",
+      "method": "IR spectroscopy",
+      "specification": "Conforms to reference spectrum",
+      "acceptance_min": null,
+      "acceptance_max": null,
+      "unit": "qualitative",
+      "result_value": null,
+      "result_text": "Conforms",
+      "conforms": true
+    }
+  ],
+  "reported_conclusion": "Complies",
+  "manufacturing_site": {
+    "name": "Zenith Excipients India Pvt Ltd",
+    "country": "India"
+  },
+  "released_by": "Daniel Whitaker",
+  "remarks": "Batch BATCH-305 of Povidone K30 was manufactured at Zenith Excipients India Pvt Ltd (India) on 06 September 2026 and released by QA on 13 September 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C05-COA",
+  "verification_status": "VERIFIED"
+}

@@ -1,0 +1,66 @@
+{
+  "document_type": "CoA",
+  "document_id": "DOC-C09-H3-COA",
+  "supplier_id": "SUP-T1-101",
+  "material_id": "MAT-005",
+  "batch_id": "BATCH-401",
+  "certificate_number": "COA/-T1-101/2026/0012",
+  "issue_date": "2026-08-04",
+  "manufacturing_date": "2026-07-28",
+  "expiry_date": "2028-07-27",
+  "tests": [
+    {
+      "test_name": "K-value",
+      "method": "Viscometry",
+      "specification": "27.0 - 32.0 K",
+      "acceptance_min": 27.0,
+      "acceptance_max": 32.0,
+      "unit": "K",
+      "result_value": 29.31,
+      "result_text": "29.31 K",
+      "conforms": true
+    },
+    {
+      "test_name": "Water content",
+      "method": "Karl Fischer",
+      "specification": "NMT 5.0 %",
+      "acceptance_min": null,
+      "acceptance_max": 5.0,
+      "unit": "%",
+      "result_value": 3.51,
+      "result_text": "3.51 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Peroxides",
+      "method": "Titration",
+      "specification": "NMT 400 ppm",
+      "acceptance_min": null,
+      "acceptance_max": 400,
+      "unit": "ppm",
+      "result_value": 123.27,
+      "result_text": "123.27 ppm",
+      "conforms": true
+    },
+    {
+      "test_name": "Identification",
+      "method": "IR spectroscopy",
+      "specification": "Conforms to reference spectrum",
+      "acceptance_min": null,
+      "acceptance_max": null,
+      "unit": "qualitative",
+      "result_value": null,
+      "result_text": "Conforms",
+      "conforms": true
+    }
+  ],
+  "reported_conclusion": "Complies",
+  "manufacturing_site": {
+    "name": "Anhui Vinylpyrrolidone Works Co Ltd",
+    "country": "China"
+  },
+  "released_by": "Dr. Meera Iyer",
+  "remarks": "Batch BATCH-401 of Povidone K30 was manufactured at Anhui Vinylpyrrolidone Works Co Ltd (China) on 28 July 2026 and released by QA on 04 August 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C09-H3-COA",
+  "verification_status": "VERIFIED"
+}

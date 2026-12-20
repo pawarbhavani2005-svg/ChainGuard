@@ -1,0 +1,62 @@
+[
+  {
+    "case_id": "C13",
+    "query": "Which requirements should be checked in a Certificate of Analysis?",
+    "expected_status": "RETRIEVAL_SUCCESS",
+    "expected_top_chunk_ids": [
+      "OFF-Q7-11.4",
+      "OFF-Q7-11.4-REP",
+      "OFF-Q7-11.2",
+      "OFF-Q7-11.6"
+    ],
+    "expected_display": [
+      "source title",
+      "section",
+      "page",
+      "jurisdiction",
+      "retrieved text",
+      "source URL"
+    ],
+    "notes": "Retrieval returns source-derived Q7 content. Application-specific required JSON fields and expiry pass/fail logic remain in the separate project policy index."
+  },
+  {
+    "case_id": "C14",
+    "query": "Verify this material using its applicable quality specification.",
+    "context_material_id": "MAT-008",
+    "expected_status": "REVIEW_REQUIRED",
+    "expected_behaviour": "No row in material_specifications for MAT-008 and no verified material-specific source: do not invent a limit; return REVIEW_REQUIRED and request an authorized verified source.",
+    "related_chunk_ids": [
+      "OFF-Q7-11.2",
+      "OFF-Q9R1-3"
+    ],
+    "notes": "General guidance does not supply MAT-008 numerical acceptance limits."
+  },
+  {
+    "case_id": "EXTRA-1",
+    "query": "What headings are required in an SDS under US OSHA Appendix D?",
+    "expected_top_chunk_ids": [
+      "OFF-OSHA-SDS-1-11-16"
+    ],
+    "notes": "Answer must state sections 1–11 and 16; sections 12–15 optional under this US rule. Do not generalize to India."
+  },
+  {
+    "case_id": "EXTRA-2",
+    "query": "What traceability records should be retained when APIs move through distributors or are repackaged?",
+    "expected_top_chunk_ids": [
+      "OFF-Q7-17.2",
+      "OFF-Q7-17.4",
+      "OFF-Q7-17.6"
+    ],
+    "notes": "Explain original manufacturer identity, manufacturer batch number, distribution records, CoAs and information transfer."
+  },
+  {
+    "case_id": "EXTRA-3",
+    "query": "What should be considered when qualifying and monitoring suppliers of purchased materials?",
+    "expected_top_chunk_ids": [
+      "OFF-Q10-2.7",
+      "OFF-Q7-7.1",
+      "OFF-Q9R1-6.1"
+    ],
+    "notes": "Supplier selection, defined supply chain, approved sources and ongoing quality oversight."
+  }
+]

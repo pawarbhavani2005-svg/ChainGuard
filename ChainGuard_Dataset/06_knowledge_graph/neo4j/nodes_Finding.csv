@@ -1,0 +1,11 @@
+﻿node_id,expected_requirement,finding_code,observed_value,review_status,rule_id,severity
+FND-C02-001,expiry_date >= 2026-12-20 (verification date),COA_EXPIRED,2026-09-30,OPEN,RULE-COA-004,CRITICAL
+FND-C03-001,batch_id is mandatory (REG-Q7 section 11.4 / CHK-SYN-COA-FIELDS),MISSING_MANDATORY_FIELD,,OPEN,RULE-COA-003,CRITICAL
+FND-C04-001,4.0 - 5.0 % (SPEC-MAT-004-02),TEST_OUT_OF_SPECIFICATION,3.6 %,OPEN,RULE-COA-005,CRITICAL
+FND-C06-001,Country of origin must be consistent across verified sources or explained by a correction,COUNTRY_OF_ORIGIN_MISMATCH,"CoO=India vs CoA site=USA, batch_master=USA",OPEN,RULE-COO-002,CRITICAL
+FND-C08-001,All 16 sections required (CHK-SYN-SDS-16 / REG-SYN-SDS-16),MISSING_SDS_SECTION,absent (15 of 16 sections),OPEN,RULE-SDS-002,MAJOR
+FND-C14-001,A verified specification/source must be supplied by an authorized user,SPECIFICATION_SOURCE_UNAVAILABLE,no rows,PENDING_REVIEW,RULE-REG-001,MAJOR
+FND-C10-001,Batch identity retained across tiers unless documented transformation exists,BATCH_NUMBER_MISMATCH,Tier-3=BATCH-101; Tier-2=BATCH-101; Tier-1=BATCH-205; Manufacturer=BATCH-205,OPEN,RULE-TIER-002,CRITICAL
+FND-C10-002,Documented transformation/relabelling evidence required when batch id changes,MISSING_TRANSFORMATION_EVIDENCE,no TRANSFORMATION_RECORD for BATCH-101/BATCH-205,OPEN,RULE-TIER-004,CRITICAL
+FND-C11-001,"Documented supply relationship (e.g., supply agreement) between adjacent tiers",UNVERIFIED_SUPPLIER_RELATIONSHIP,no row for SUP-T3-103 -> SUP-T2-103,PENDING_REVIEW,RULE-TIER-001,MAJOR
+FND-C12-001,Material identity must be consistent across tiers for the same batch,MATERIAL_MISMATCH_ACROSS_TIERS,Tier-3=MAT-002; Tier-2=MAT-002; Tier-1=MAT-007,OPEN,RULE-TIER-003,CRITICAL

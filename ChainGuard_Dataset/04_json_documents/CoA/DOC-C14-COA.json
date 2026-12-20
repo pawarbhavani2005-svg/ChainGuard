@@ -1,0 +1,55 @@
+{
+  "document_type": "CoA",
+  "document_id": "DOC-C14-COA",
+  "supplier_id": "SUP-T1-105",
+  "material_id": "MAT-008",
+  "batch_id": "BATCH-701",
+  "certificate_number": "COA/-T1-105/2026/0009",
+  "issue_date": "2026-09-22",
+  "manufacturing_date": "2026-09-15",
+  "expiry_date": "2028-09-14",
+  "tests": [
+    {
+      "test_name": "Viscosity (2% solution)",
+      "method": "Viscometry",
+      "specification": "Per supplier in-house specification",
+      "acceptance_min": null,
+      "acceptance_max": null,
+      "unit": "cP",
+      "result_value": 5.2,
+      "result_text": "5.2 cP",
+      "conforms": true
+    },
+    {
+      "test_name": "Loss on drying",
+      "method": "Gravimetric",
+      "specification": "Per supplier in-house specification",
+      "acceptance_min": null,
+      "acceptance_max": null,
+      "unit": "%",
+      "result_value": 3.1,
+      "result_text": "3.1 %",
+      "conforms": true
+    },
+    {
+      "test_name": "pH",
+      "method": "Potentiometry",
+      "specification": "Per supplier in-house specification",
+      "acceptance_min": null,
+      "acceptance_max": null,
+      "unit": "pH",
+      "result_value": 6.1,
+      "result_text": "6.1 pH",
+      "conforms": true
+    }
+  ],
+  "reported_conclusion": "Complies",
+  "manufacturing_site": {
+    "name": "Cellulose Craft Pharma Pvt Ltd",
+    "country": "India"
+  },
+  "released_by": "Liam Doyle",
+  "remarks": "Batch BATCH-701 of Hypromellose was manufactured at Cellulose Craft Pharma Pvt Ltd (India) on 15 September 2026 and released by QA on 22 September 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C14-COA",
+  "verification_status": "VERIFIED"
+}

@@ -1,0 +1,26 @@
+{
+  "document_type": "CoO",
+  "document_id": "DOC-C06-COO",
+  "supplier_id": "SUP-T1-006",
+  "material_id": "MAT-006",
+  "batch_id": "BATCH-306",
+  "certificate_number": "COO/-T1-006/2026/0006",
+  "country_of_origin": "India",
+  "exporter_name": "Atlantic Starch and Derivatives Inc",
+  "producer_name": "Atlantic Starch and Derivatives Inc",
+  "issue_date": "2026-09-14",
+  "origin_evidence": [
+    {
+      "evidence_type": "PRODUCER_DECLARATION",
+      "reference": "PD-DOC-C06-COO"
+    },
+    {
+      "evidence_type": "MANUFACTURING_RECORD_REFERENCE",
+      "reference": "MR-BATCH-306"
+    }
+  ],
+  "origin_explanation": "",
+  "remarks": "Maize Starch produced by Atlantic Starch and Derivatives Inc in India; exported by Atlantic Starch and Derivatives Inc on 14 September 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C06-COO",
+  "verification_status": "VERIFIED"
+}

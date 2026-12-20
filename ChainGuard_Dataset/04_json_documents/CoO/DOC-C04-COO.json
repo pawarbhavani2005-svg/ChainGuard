@@ -1,0 +1,26 @@
+{
+  "document_type": "CoO",
+  "document_id": "DOC-C04-COO",
+  "supplier_id": "SUP-T1-004",
+  "material_id": "MAT-004",
+  "batch_id": "BATCH-304",
+  "certificate_number": "COO/-T1-004/2026/0004",
+  "country_of_origin": "Germany",
+  "exporter_name": "Rhine Pharma Excipients GmbH",
+  "producer_name": "Rhine Pharma Excipients GmbH",
+  "issue_date": "2026-09-12",
+  "origin_evidence": [
+    {
+      "evidence_type": "PRODUCER_DECLARATION",
+      "reference": "PD-DOC-C04-COO"
+    },
+    {
+      "evidence_type": "MANUFACTURING_RECORD_REFERENCE",
+      "reference": "MR-BATCH-304"
+    }
+  ],
+  "origin_explanation": "",
+  "remarks": "Magnesium Stearate produced by Rhine Pharma Excipients GmbH in Germany; exported by Rhine Pharma Excipients GmbH on 12 September 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C04-COO",
+  "verification_status": "VERIFIED"
+}

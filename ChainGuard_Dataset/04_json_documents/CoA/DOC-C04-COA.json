@@ -1,0 +1,66 @@
+{
+  "document_type": "CoA",
+  "document_id": "DOC-C04-COA",
+  "supplier_id": "SUP-T1-004",
+  "material_id": "MAT-004",
+  "batch_id": "BATCH-304",
+  "certificate_number": "COA/-T1-004/2026/0004",
+  "issue_date": "2026-09-12",
+  "manufacturing_date": "2026-09-05",
+  "expiry_date": "2028-09-04",
+  "tests": [
+    {
+      "test_name": "Loss on drying",
+      "method": "Gravimetric",
+      "specification": "NMT 6.0 %",
+      "acceptance_min": null,
+      "acceptance_max": 6.0,
+      "unit": "%",
+      "result_value": 3.05,
+      "result_text": "3.05 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Magnesium content",
+      "method": "Complexometric titration",
+      "specification": "4.0 - 5.0 %",
+      "acceptance_min": 4.0,
+      "acceptance_max": 5.0,
+      "unit": "%",
+      "result_value": 3.6,
+      "result_text": "3.6 %",
+      "conforms": true
+    },
+    {
+      "test_name": "Heavy metals",
+      "method": "Colorimetric",
+      "specification": "NMT 20 ppm",
+      "acceptance_min": null,
+      "acceptance_max": 20,
+      "unit": "ppm",
+      "result_value": 6.48,
+      "result_text": "6.48 ppm",
+      "conforms": true
+    },
+    {
+      "test_name": "Identification",
+      "method": "IR spectroscopy",
+      "specification": "Conforms to reference spectrum",
+      "acceptance_min": null,
+      "acceptance_max": null,
+      "unit": "qualitative",
+      "result_value": null,
+      "result_text": "Conforms",
+      "conforms": true
+    }
+  ],
+  "reported_conclusion": "Complies",
+  "manufacturing_site": {
+    "name": "Rhine Pharma Excipients GmbH",
+    "country": "Germany"
+  },
+  "released_by": "Dr. Katrin Vogel",
+  "remarks": "Batch BATCH-304 of Magnesium Stearate was manufactured at Rhine Pharma Excipients GmbH (Germany) on 05 September 2026 and released by QA on 12 September 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C04-COA",
+  "verification_status": "VERIFIED"
+}

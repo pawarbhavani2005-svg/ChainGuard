@@ -1,0 +1,26 @@
+{
+  "document_type": "CoO",
+  "document_id": "DOC-C03-COO",
+  "supplier_id": "SUP-T1-003",
+  "material_id": "MAT-003",
+  "batch_id": "BATCH-303",
+  "certificate_number": "COO/-T1-003/2026/0003",
+  "country_of_origin": "Switzerland",
+  "exporter_name": "Helvetia Pharma Ingredients AG",
+  "producer_name": "Helvetia Pharma Ingredients AG",
+  "issue_date": "2026-09-11",
+  "origin_evidence": [
+    {
+      "evidence_type": "PRODUCER_DECLARATION",
+      "reference": "PD-DOC-C03-COO"
+    },
+    {
+      "evidence_type": "MANUFACTURING_RECORD_REFERENCE",
+      "reference": "MR-BATCH-303"
+    }
+  ],
+  "origin_explanation": "",
+  "remarks": "Microcrystalline Cellulose produced by Helvetia Pharma Ingredients AG in Switzerland; exported by Helvetia Pharma Ingredients AG on 11 September 2026.",
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C03-COO",
+  "verification_status": "VERIFIED"
+}

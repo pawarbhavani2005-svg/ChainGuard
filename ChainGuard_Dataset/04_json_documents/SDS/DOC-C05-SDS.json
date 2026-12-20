@@ -1,0 +1,92 @@
+{
+  "document_type": "SDS",
+  "document_id": "DOC-C05-SDS",
+  "supplier_id": "SUP-T1-005",
+  "material_id": "MAT-005",
+  "product_identifier": "Povidone K30 | CAS 9003-39-8",
+  "revision_date": "2025-04-15",
+  "sections": [
+    {
+      "section_number": 1,
+      "title": "Identification",
+      "content": "Product identifier: Povidone K30. Supplier: Zenith Excipients India Pvt Ltd, Gujarat, India. Emergency contact: +00-0000-000000 (synthetic)."
+    },
+    {
+      "section_number": 2,
+      "title": "Hazard(s) identification",
+      "content": "Hazard(s) identification: synthetic demonstration content for Povidone K30."
+    },
+    {
+      "section_number": 3,
+      "title": "Composition/information on ingredients",
+      "content": "Substance: Povidone K30; CAS number 9003-39-8; purity per supplier specification."
+    },
+    {
+      "section_number": 4,
+      "title": "First-aid measures",
+      "content": "First-aid measures: synthetic demonstration content for Povidone K30."
+    },
+    {
+      "section_number": 5,
+      "title": "Fire-fighting measures",
+      "content": "Fire-fighting measures: synthetic demonstration content for Povidone K30."
+    },
+    {
+      "section_number": 6,
+      "title": "Accidental release measures",
+      "content": "Accidental release measures: synthetic demonstration content for Povidone K30."
+    },
+    {
+      "section_number": 7,
+      "title": "Handling and storage",
+      "content": "Handling and storage: synthetic demonstration content for Povidone K30."
+    },
+    {
+      "section_number": 8,
+      "title": "Exposure controls/personal protection",
+      "content": "Exposure controls/personal protection: synthetic demonstration content for Povidone K30."
+    },
+    {
+      "section_number": 9,
+      "title": "Physical and chemical properties",
+      "content": "Physical and chemical properties: synthetic demonstration content for Povidone K30."
+    },
+    {
+      "section_number": 10,
+      "title": "Stability and reactivity",
+      "content": "Stability and reactivity: synthetic demonstration content for Povidone K30."
+    },
+    {
+      "section_number": 11,
+      "title": "Toxicological information",
+      "content": "Toxicological information: synthetic demonstration content for Povidone K30."
+    },
+    {
+      "section_number": 12,
+      "title": "Ecological information",
+      "content": "Ecological information: synthetic demonstration content for Povidone K30."
+    },
+    {
+      "section_number": 13,
+      "title": "Disposal considerations",
+      "content": "Disposal considerations: synthetic demonstration content for Povidone K30."
+    },
+    {
+      "section_number": 14,
+      "title": "Transport information",
+      "content": "Transport information: synthetic demonstration content for Povidone K30."
+    },
+    {
+      "section_number": 15,
+      "title": "Regulatory information",
+      "content": "Regulatory information: synthetic demonstration content for Povidone K30."
+    },
+    {
+      "section_number": 16,
+      "title": "Other information",
+      "content": "Other information: synthetic demonstration content for Povidone K30."
+    }
+  ],
+  "source_url": "synthetic://chainguard-demo/documents/DOC-C05-SDS",
+  "verification_status": "VERIFIED"
+}
