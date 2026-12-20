@@ -1,7 +1,0 @@
-{
-  "node_id": "",
-  "node_type": "Supplier|Material|Batch|Shipment|Document|Regulation|Finding|Decision",
-  "properties": {},
-  "source_document_id": "",
-  "verification_status": "UNVERIFIED"
-}
